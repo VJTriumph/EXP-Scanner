@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03 16:04 UTC",
+    "generated_at": "2026-12-04 21:39 UTC",
     "length": 90,
     "days_in_year": 252,
     "beta_window": 252,
@@ -581,15 +581,15 @@
       "name": "India VIX",
       "symbol": "^INDIAVIX",
       "slope_data": {
-        "slope": 183.6989,
-        "raw_slope": 261.7758,
+        "slope": 183.686,
+        "raw_slope": 261.7649,
         "r2": 0.7017,
         "above_threshold": true
       },
       "high52_data": {
         "current": 15.31,
         "high52": 27.89,
-        "pct_from_high": -45.1
+        "pct_from_high": -45.11
       },
       "beta": -4.308,
       "signal_color": "bright_green"
@@ -6167,17 +6167,17 @@
       "industry": "Capital Goods",
       "isin": "INE545A01024",
       "slope_data": {
-        "slope": -54.8987,
-        "raw_slope": -97.3453,
-        "r2": 0.564,
+        "slope": -52.3277,
+        "raw_slope": -97.0502,
+        "r2": 0.5392,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 376.9,
+        "current": 359.65,
         "high52": 739.25,
-        "pct_from_high": -49.02
+        "pct_from_high": -51.35
       },
-      "beta": 1.675,
+      "beta": 1.681,
       "signal_color": "bright_red"
     },
     {
@@ -6827,18 +6827,18 @@
       "industry": "Financial Services",
       "isin": "INE726G01019",
       "slope_data": {
-        "slope": -19.723,
-        "raw_slope": -38.0944,
-        "r2": 0.5177,
+        "slope": -18.2681,
+        "raw_slope": -37.1922,
+        "r2": 0.4912,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 488.9,
+        "current": 478.5,
         "high52": 522.35,
-        "pct_from_high": -6.4
+        "pct_from_high": -8.39
       },
-      "beta": 0.83,
-      "signal_color": "bright_red"
+      "beta": 0.834,
+      "signal_color": "faded_red"
     },
     {
       "name": "IDBI Bank Ltd.",
@@ -9245,7 +9245,7 @@
       },
       "high52_data": {
         "current": 129425.0,
-        "high52": 154503.64,
+        "high52": 154503.62,
         "pct_from_high": -16.23
       },
       "beta": 0.793,
