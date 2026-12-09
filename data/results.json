@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08 03:11 UTC",
+    "generated_at": "2026-12-09 00:17 UTC",
     "length": 90,
     "days_in_year": 252,
     "beta_window": 252,
@@ -603,17 +603,17 @@
       "industry": "Financial Services",
       "isin": "INE466L01038",
       "slope_data": {
-        "slope": -0.0075,
-        "raw_slope": -3.03,
-        "r2": 0.0025,
+        "slope": -0.0004,
+        "raw_slope": -1.1815,
+        "r2": 0.0004,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1220.0,
+        "current": 1228.0,
         "high52": 1250.0,
-        "pct_from_high": -2.4
+        "pct_from_high": -1.76
       },
-      "beta": 1.262,
+      "beta": 1.26,
       "signal_color": "gray"
     },
     {
@@ -623,17 +623,17 @@
       "industry": "Diversified",
       "isin": "INE470A01017",
       "slope_data": {
-        "slope": -51.2527,
-        "raw_slope": -56.1515,
-        "r2": 0.9128,
+        "slope": -51.49,
+        "raw_slope": -56.2941,
+        "r2": 0.9147,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 27745.0,
+        "current": 27750.0,
         "high52": 37097.74,
-        "pct_from_high": -25.21
+        "pct_from_high": -25.2
       },
-      "beta": 0.808,
+      "beta": 0.806,
       "signal_color": "bright_red"
     },
     {
@@ -663,17 +663,17 @@
       "industry": "Construction Materials",
       "isin": "INE012A01025",
       "slope_data": {
-        "slope": -14.7686,
-        "raw_slope": -31.3356,
-        "r2": 0.4713,
+        "slope": -14.2381,
+        "raw_slope": -30.8352,
+        "r2": 0.4617,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1192.3,
-        "high52": 1859.44,
-        "pct_from_high": -35.88
+        "current": 1186.2,
+        "high52": 1841.25,
+        "pct_from_high": -35.58
       },
-      "beta": 1.2,
+      "beta": 1.195,
       "signal_color": "faded_red"
     },
     {
@@ -743,17 +743,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE491J01022",
       "slope_data": {
-        "slope": 0.0907,
-        "raw_slope": 7.0265,
-        "r2": 0.0129,
+        "slope": 0.0149,
+        "raw_slope": 3.6843,
+        "r2": 0.004,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 610.6,
+        "current": 618.5,
         "high52": 678.8,
-        "pct_from_high": -10.05
+        "pct_from_high": -8.88
       },
-      "beta": 0.906,
+      "beta": 0.908,
       "signal_color": "gray"
     },
     {
@@ -763,15 +763,15 @@
       "industry": "Financial Services",
       "isin": "INE949L01017",
       "slope_data": {
-        "slope": -19.9891,
-        "raw_slope": -36.8456,
-        "r2": 0.5425,
+        "slope": -19.9684,
+        "raw_slope": -36.8324,
+        "r2": 0.5421,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 963.0,
+        "current": 971.8,
         "high52": 1128.6,
-        "pct_from_high": -14.67
+        "pct_from_high": -13.89
       },
       "beta": 1.193,
       "signal_color": "bright_red"
@@ -803,17 +803,17 @@
       "industry": "Capital Goods",
       "isin": "INE555B01013",
       "slope_data": {
-        "slope": 50.745,
-        "raw_slope": 108.0532,
-        "r2": 0.4696,
+        "slope": 46.0335,
+        "raw_slope": 102.7229,
+        "r2": 0.4481,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1899.9,
+        "current": 1866.0,
         "high52": 2307.3,
-        "pct_from_high": -17.66
+        "pct_from_high": -19.13
       },
-      "beta": 0.604,
+      "beta": 0.595,
       "signal_color": "faded_green"
     },
     {
@@ -823,17 +823,17 @@
       "industry": "Financial Services",
       "isin": "INE883F01010",
       "slope_data": {
-        "slope": -36.47,
-        "raw_slope": -41.2545,
-        "r2": 0.884,
+        "slope": -36.3262,
+        "raw_slope": -41.1363,
+        "r2": 0.8831,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 420.75,
+        "current": 417.65,
         "high52": 556.5,
-        "pct_from_high": -24.39
+        "pct_from_high": -24.95
       },
-      "beta": 0.69,
+      "beta": 0.685,
       "signal_color": "bright_red"
     },
     {
@@ -843,17 +843,17 @@
       "industry": "Healthcare",
       "isin": "INE767A01016",
       "slope_data": {
-        "slope": 25.0925,
-        "raw_slope": 60.4042,
-        "r2": 0.4154,
+        "slope": 27.4427,
+        "raw_slope": 63.6128,
+        "r2": 0.4314,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 494.6,
-        "high52": 508.75,
-        "pct_from_high": -2.78
+        "current": 511.95,
+        "high52": 511.95,
+        "pct_from_high": 0.0
       },
-      "beta": 0.627,
+      "beta": 0.639,
       "signal_color": "faded_green"
     },
     {
@@ -903,17 +903,17 @@
       "industry": "Financial Services",
       "isin": "INE216P01012",
       "slope_data": {
-        "slope": -51.2336,
-        "raw_slope": -55.4572,
-        "r2": 0.9238,
+        "slope": -51.466,
+        "raw_slope": -55.6273,
+        "r2": 0.9252,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1067.9,
-        "high52": 1576.6,
-        "pct_from_high": -32.27
+        "current": 1067.3,
+        "high52": 1569.2,
+        "pct_from_high": -31.98
       },
-      "beta": 0.759,
+      "beta": 0.757,
       "signal_color": "bright_red"
     },
     {
@@ -923,17 +923,17 @@
       "industry": "Healthcare",
       "isin": "INE358A01014",
       "slope_data": {
-        "slope": -0.6647,
-        "raw_slope": -8.1647,
-        "r2": 0.0814,
+        "slope": -0.3671,
+        "raw_slope": -6.7153,
+        "r2": 0.0547,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 27760.0,
+        "current": 27575.0,
         "high52": 29387.33,
-        "pct_from_high": -5.54
+        "pct_from_high": -6.17
       },
-      "beta": 0.286,
+      "beta": 0.283,
       "signal_color": "gray"
     },
     {
@@ -943,17 +943,17 @@
       "industry": "Capital Goods",
       "isin": "INE731H01025",
       "slope_data": {
-        "slope": 4.989,
-        "raw_slope": 30.9061,
-        "r2": 0.1614,
+        "slope": 5.5718,
+        "raw_slope": 32.6181,
+        "r2": 0.1708,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1320.7,
+        "current": 1343.3,
         "high52": 1356.8,
-        "pct_from_high": -2.66
+        "pct_from_high": -0.99
       },
-      "beta": 0.943,
+      "beta": 0.946,
       "signal_color": "gray"
     },
     {
@@ -1083,17 +1083,17 @@
       "industry": "Oil Gas & Consumable Fuels",
       "isin": "INE399L01023",
       "slope_data": {
-        "slope": -37.0792,
-        "raw_slope": -45.59,
-        "r2": 0.8133,
+        "slope": -36.8923,
+        "raw_slope": -45.4616,
+        "r2": 0.8115,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 546.6,
+        "current": 546.1,
         "high52": 808.27,
-        "pct_from_high": -32.37
+        "pct_from_high": -32.44
       },
-      "beta": 0.836,
+      "beta": 0.833,
       "signal_color": "bright_red"
     },
     {
@@ -1123,17 +1123,17 @@
       "industry": "Consumer Services",
       "isin": "INE647O01011",
       "slope_data": {
-        "slope": -73.4702,
-        "raw_slope": -77.5813,
-        "r2": 0.947,
+        "slope": -73.6234,
+        "raw_slope": -77.6521,
+        "r2": 0.9481,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 38.37,
+        "current": 37.94,
         "high52": 78.63,
-        "pct_from_high": -51.2
+        "pct_from_high": -51.75
       },
-      "beta": 1.37,
+      "beta": 1.362,
       "signal_color": "bright_red"
     },
     {
@@ -1223,15 +1223,15 @@
       "industry": "Consumer Services",
       "isin": "INE679V01027",
       "slope_data": {
-        "slope": -27.0491,
-        "raw_slope": -38.1645,
-        "r2": 0.7088,
+        "slope": -27.3129,
+        "raw_slope": -38.345,
+        "r2": 0.7123,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 538.15,
+        "current": 539.85,
         "high52": 667.13,
-        "pct_from_high": -19.33
+        "pct_from_high": -19.08
       },
       "beta": 0.4,
       "signal_color": "bright_red"
@@ -1243,17 +1243,17 @@
       "industry": "Healthcare",
       "isin": "INE837H01020",
       "slope_data": {
-        "slope": -14.6031,
-        "raw_slope": -32.4991,
-        "r2": 0.4493,
+        "slope": -12.9355,
+        "raw_slope": -31.1219,
+        "r2": 0.4156,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 287.4,
+        "current": 291.5,
         "high52": 390.42,
-        "pct_from_high": -26.39
+        "pct_from_high": -25.34
       },
-      "beta": 0.915,
+      "beta": 0.918,
       "signal_color": "faded_red"
     },
     {
@@ -1323,17 +1323,17 @@
       "industry": "Chemicals",
       "isin": "INE0BWX01014",
       "slope_data": {
-        "slope": 2.3575,
-        "raw_slope": 21.1619,
-        "r2": 0.1114,
+        "slope": 2.5686,
+        "raw_slope": 22.0398,
+        "r2": 0.1165,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1871.8,
+        "current": 1878.9,
         "high52": 1934.6,
-        "pct_from_high": -3.25
+        "pct_from_high": -2.88
       },
-      "beta": 0.619,
+      "beta": 0.617,
       "signal_color": "gray"
     },
     {
@@ -1363,17 +1363,17 @@
       "industry": "Information Technology",
       "isin": "INE00WC01027",
       "slope_data": {
-        "slope": -2.3649,
-        "raw_slope": -19.9879,
-        "r2": 0.1183,
+        "slope": -2.4123,
+        "raw_slope": -20.1006,
+        "r2": 0.12,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1615.1,
+        "current": 1628.7,
         "high52": 1821.9,
-        "pct_from_high": -11.35
+        "pct_from_high": -10.6
       },
-      "beta": 0.556,
+      "beta": 0.557,
       "signal_color": "gray"
     },
     {
@@ -1403,17 +1403,17 @@
       "industry": "Healthcare",
       "isin": "INE031B01049",
       "slope_data": {
-        "slope": -7.6214,
-        "raw_slope": -19.029,
-        "r2": 0.4005,
+        "slope": -9.0515,
+        "raw_slope": -20.1538,
+        "r2": 0.4491,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 3305.7,
+        "current": 3289.8,
         "high52": 3718.2,
-        "pct_from_high": -11.09
+        "pct_from_high": -11.52
       },
-      "beta": 0.44,
+      "beta": 0.436,
       "signal_color": "faded_red"
     },
     {
@@ -1423,17 +1423,17 @@
       "industry": "Healthcare",
       "isin": "INE09XN01023",
       "slope_data": {
-        "slope": 1.0067,
-        "raw_slope": 15.8523,
-        "r2": 0.0635,
+        "slope": 1.1601,
+        "raw_slope": 16.8681,
+        "r2": 0.0688,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 850.9,
-        "high52": 850.9,
+        "current": 869.15,
+        "high52": 869.15,
         "pct_from_high": 0.0
       },
-      "beta": 0.707,
+      "beta": 0.712,
       "signal_color": "gray"
     },
     {
@@ -1474,17 +1474,17 @@
       "industry": "Healthcare",
       "isin": "INE03Q201024",
       "slope_data": {
-        "slope": 12.4832,
-        "raw_slope": 40.3673,
-        "r2": 0.3092,
+        "slope": 10.2793,
+        "raw_slope": 36.1288,
+        "r2": 0.2845,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1400.4,
+        "current": 1403.7,
         "high52": 1520.7,
-        "pct_from_high": -7.91
+        "pct_from_high": -7.69
       },
-      "beta": 0.503,
+      "beta": 0.502,
       "signal_color": "faded_green"
     },
     {
@@ -1534,17 +1534,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE552Z01027",
       "slope_data": {
-        "slope": 126.4902,
-        "raw_slope": 158.594,
-        "r2": 0.7976,
+        "slope": 133.5704,
+        "raw_slope": 165.2468,
+        "r2": 0.8083,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 876.1,
+        "current": 859.5,
         "high52": 898.1,
-        "pct_from_high": -2.45
+        "pct_from_high": -4.3
       },
-      "beta": 0.872,
+      "beta": 0.86,
       "signal_color": "bright_green"
     },
     {
@@ -1554,17 +1554,17 @@
       "industry": "Textiles",
       "isin": "INE270A01029",
       "slope_data": {
-        "slope": -31.2603,
-        "raw_slope": -69.3186,
-        "r2": 0.451,
+        "slope": -29.5416,
+        "raw_slope": -68.0616,
+        "r2": 0.434,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 7.97,
-        "high52": 16.98,
-        "pct_from_high": -53.06
+        "current": 7.92,
+        "high52": 16.92,
+        "pct_from_high": -53.19
       },
-      "beta": 1.216,
+      "beta": 1.21,
       "signal_color": "faded_red"
     },
     {
@@ -1574,17 +1574,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE885A01032",
       "slope_data": {
-        "slope": -44.9229,
-        "raw_slope": -58.5192,
-        "r2": 0.7677,
+        "slope": -45.2229,
+        "raw_slope": -58.6647,
+        "r2": 0.7709,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 718.15,
+        "current": 715.0,
         "high52": 964.58,
-        "pct_from_high": -25.55
+        "pct_from_high": -25.87
       },
-      "beta": 0.911,
+      "beta": 0.907,
       "signal_color": "bright_red"
     },
     {
@@ -1594,17 +1594,17 @@
       "industry": "Consumer Durables",
       "isin": "INE371P01015",
       "slope_data": {
-        "slope": -21.7471,
-        "raw_slope": -38.9403,
-        "r2": 0.5585,
+        "slope": -20.7348,
+        "raw_slope": -38.3392,
+        "r2": 0.5408,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 6750.0,
+        "current": 6834.0,
         "high52": 8842.5,
-        "pct_from_high": -23.66
+        "pct_from_high": -22.71
       },
-      "beta": 1.175,
+      "beta": 1.176,
       "signal_color": "bright_red"
     },
     {
@@ -1654,17 +1654,17 @@
       "industry": "Realty",
       "isin": "INE242C01024",
       "slope_data": {
-        "slope": -55.3977,
-        "raw_slope": -69.7139,
-        "r2": 0.7946,
+        "slope": -56.1973,
+        "raw_slope": -70.0874,
+        "r2": 0.8018,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 447.8,
+        "current": 454.6,
         "high52": 638.25,
-        "pct_from_high": -29.84
+        "pct_from_high": -28.77
       },
-      "beta": 1.388,
+      "beta": 1.39,
       "signal_color": "bright_red"
     },
     {
@@ -1714,17 +1714,17 @@
       "industry": "Chemicals",
       "isin": "INE930P01018",
       "slope_data": {
-        "slope": 0.4753,
-        "raw_slope": 11.3025,
-        "r2": 0.0421,
+        "slope": 0.8803,
+        "raw_slope": 14.3418,
+        "r2": 0.0614,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1386.5,
-        "high52": 1386.5,
+        "current": 1394.9,
+        "high52": 1394.9,
         "pct_from_high": 0.0
       },
-      "beta": 0.412,
+      "beta": 0.414,
       "signal_color": "gray"
     },
     {
@@ -1734,17 +1734,17 @@
       "industry": "Capital Goods",
       "isin": "INE372A01015",
       "slope_data": {
-        "slope": -3.1424,
-        "raw_slope": -26.5586,
-        "r2": 0.1183,
+        "slope": -4.3796,
+        "raw_slope": -29.1045,
+        "r2": 0.1505,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 15567.0,
+        "current": 15424.0,
         "high52": 18945.0,
-        "pct_from_high": -17.83
+        "pct_from_high": -18.59
       },
-      "beta": 0.758,
+      "beta": 0.751,
       "signal_color": "gray"
     },
     {
@@ -1794,17 +1794,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE438A01022",
       "slope_data": {
-        "slope": -4.9218,
-        "raw_slope": -18.8659,
-        "r2": 0.2609,
+        "slope": -4.9288,
+        "raw_slope": -18.8745,
+        "r2": 0.2611,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 411.35,
+        "current": 415.65,
         "high52": 528.48,
-        "pct_from_high": -22.16
+        "pct_from_high": -21.35
       },
-      "beta": 1.037,
+      "beta": 1.038,
       "signal_color": "faded_red"
     },
     {
@@ -1834,17 +1834,17 @@
       "industry": "Chemicals",
       "isin": "INE128X01021",
       "slope_data": {
-        "slope": -36.0057,
-        "raw_slope": -45.6759,
-        "r2": 0.7883,
+        "slope": -33.6014,
+        "raw_slope": -43.8186,
+        "r2": 0.7668,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 480.15,
+        "current": 469.3,
         "high52": 622.26,
-        "pct_from_high": -22.84
+        "pct_from_high": -24.58
       },
-      "beta": 0.284,
+      "beta": 0.274,
       "signal_color": "bright_red"
     },
     {
@@ -1854,17 +1854,17 @@
       "industry": "Consumer Services",
       "isin": "INE955V01021",
       "slope_data": {
-        "slope": -52.6924,
-        "raw_slope": -60.3582,
-        "r2": 0.873,
+        "slope": -52.5978,
+        "raw_slope": -60.3031,
+        "r2": 0.8722,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 358.0,
+        "current": 353.75,
         "high52": 515.5,
-        "pct_from_high": -30.55
+        "pct_from_high": -31.38
       },
-      "beta": 0.955,
+      "beta": 0.948,
       "signal_color": "bright_red"
     },
     {
@@ -1874,17 +1874,17 @@
       "industry": "Textiles",
       "isin": "INE034A01011",
       "slope_data": {
-        "slope": -6.0851,
-        "raw_slope": -20.9587,
-        "r2": 0.2903,
+        "slope": -6.9459,
+        "raw_slope": -21.9069,
+        "r2": 0.3171,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 496.35,
+        "current": 501.9,
         "high52": 582.44,
-        "pct_from_high": -14.78
+        "pct_from_high": -13.83
       },
-      "beta": 0.612,
+      "beta": 0.614,
       "signal_color": "faded_red"
     },
     {
@@ -1914,17 +1914,17 @@
       "industry": "Metals & Mining",
       "isin": "INE348A01023",
       "slope_data": {
-        "slope": -75.2503,
-        "raw_slope": -81.0582,
-        "r2": 0.9283,
+        "slope": -74.7514,
+        "raw_slope": -80.7393,
+        "r2": 0.9258,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 412.1,
+        "current": 402.7,
         "high52": 899.06,
-        "pct_from_high": -54.16
+        "pct_from_high": -55.21
       },
-      "beta": 1.111,
+      "beta": 1.099,
       "signal_color": "bright_red"
     },
     {
@@ -1954,17 +1954,17 @@
       "industry": "Construction",
       "isin": "INE442H01029",
       "slope_data": {
-        "slope": -9.3348,
-        "raw_slope": -28.6199,
-        "r2": 0.3262,
+        "slope": -8.4644,
+        "raw_slope": -27.4939,
+        "r2": 0.3079,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 107.23,
-        "high52": 183.97,
-        "pct_from_high": -41.71
+        "current": 107.3,
+        "high52": 177.76,
+        "pct_from_high": -39.64
       },
-      "beta": 1.308,
+      "beta": 1.304,
       "signal_color": "faded_red"
     },
     {
@@ -1994,17 +1994,17 @@
       "industry": "Healthcare",
       "isin": "INE914M01019",
       "slope_data": {
-        "slope": -12.6032,
-        "raw_slope": -34.7947,
-        "r2": 0.3622,
+        "slope": -11.2828,
+        "raw_slope": -33.6223,
+        "r2": 0.3356,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 771.95,
+        "current": 767.0,
         "high52": 869.7,
-        "pct_from_high": -11.24
+        "pct_from_high": -11.81
       },
-      "beta": 0.419,
+      "beta": 0.415,
       "signal_color": "faded_red"
     },
     {
@@ -2094,15 +2094,15 @@
       "industry": "Chemicals",
       "isin": "INE100A01010",
       "slope_data": {
-        "slope": -57.8105,
-        "raw_slope": -63.1754,
-        "r2": 0.9151,
+        "slope": -58.1419,
+        "raw_slope": -63.3785,
+        "r2": 0.9174,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 5005.0,
+        "current": 5020.5,
         "high52": 7073.12,
-        "pct_from_high": -29.24
+        "pct_from_high": -29.02
       },
       "beta": 0.537,
       "signal_color": "bright_red"
@@ -2154,17 +2154,17 @@
       "industry": "Financial Services",
       "isin": "INE206F01022",
       "slope_data": {
-        "slope": -0.0661,
-        "raw_slope": -4.8695,
-        "r2": 0.0136,
+        "slope": -0.0398,
+        "raw_slope": -4.131,
+        "r2": 0.0096,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 557.15,
+        "current": 564.1,
         "high52": 667.9,
-        "pct_from_high": -16.58
+        "pct_from_high": -15.54
       },
-      "beta": 1.636,
+      "beta": 1.635,
       "signal_color": "gray"
     },
     {
@@ -2194,17 +2194,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE871C01038",
       "slope_data": {
-        "slope": -47.5402,
-        "raw_slope": -58.0735,
-        "r2": 0.8186,
+        "slope": -45.7115,
+        "raw_slope": -56.7216,
+        "r2": 0.8059,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 694.05,
+        "current": 720.3,
         "high52": 1486.54,
-        "pct_from_high": -53.31
+        "pct_from_high": -51.55
       },
-      "beta": 1.284,
+      "beta": 1.296,
       "signal_color": "bright_red"
     },
     {
@@ -2234,17 +2234,17 @@
       "industry": "Financial Services",
       "isin": "INE483S01020",
       "slope_data": {
-        "slope": -52.8645,
-        "raw_slope": -67.1141,
-        "r2": 0.7877,
+        "slope": -52.3954,
+        "raw_slope": -66.8843,
+        "r2": 0.7834,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 126.64,
-        "high52": 194.2,
-        "pct_from_high": -34.79
+        "current": 125.92,
+        "high52": 192.8,
+        "pct_from_high": -34.69
       },
-      "beta": 1.066,
+      "beta": 1.061,
       "signal_color": "bright_red"
     },
     {
@@ -2394,15 +2394,15 @@
       "industry": "Consumer Durables",
       "isin": "INE193E01025",
       "slope_data": {
-        "slope": -48.0793,
-        "raw_slope": -57.3159,
-        "r2": 0.8388,
+        "slope": -48.9441,
+        "raw_slope": -57.6902,
+        "r2": 0.8484,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 279.35,
+        "current": 279.85,
         "high52": 481.02,
-        "pct_from_high": -41.92
+        "pct_from_high": -41.82
       },
       "beta": 0.761,
       "signal_color": "bright_red"
@@ -2494,17 +2494,17 @@
       "industry": "Chemicals",
       "isin": "INE050E01027",
       "slope_data": {
-        "slope": -23.9837,
-        "raw_slope": -48.7419,
-        "r2": 0.4921,
+        "slope": -23.7731,
+        "raw_slope": -48.5834,
+        "r2": 0.4893,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1904.9,
+        "current": 1881.9,
         "high52": 2566.8,
-        "pct_from_high": -25.79
+        "pct_from_high": -26.68
       },
-      "beta": 1.279,
+      "beta": 1.269,
       "signal_color": "faded_red"
     },
     {
@@ -2674,17 +2674,17 @@
       "industry": "Consumer Durables",
       "isin": "INE176A01028",
       "slope_data": {
-        "slope": -16.6616,
-        "raw_slope": -29.6992,
-        "r2": 0.561,
+        "slope": -17.4494,
+        "raw_slope": -30.2902,
+        "r2": 0.5761,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 597.9,
-        "high52": 954.47,
-        "pct_from_high": -37.36
+        "current": 605.0,
+        "high52": 953.61,
+        "pct_from_high": -36.56
       },
-      "beta": 0.956,
+      "beta": 0.958,
       "signal_color": "bright_red"
     },
     {
@@ -2694,17 +2694,17 @@
       "industry": "Chemicals",
       "isin": "INE462A01022",
       "slope_data": {
-        "slope": -44.6495,
-        "raw_slope": -52.9181,
-        "r2": 0.8437,
+        "slope": -43.885,
+        "raw_slope": -52.5098,
+        "r2": 0.8357,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 3389.2,
+        "current": 3380.5,
         "high52": 4797.5,
-        "pct_from_high": -29.35
+        "pct_from_high": -29.54
       },
-      "beta": 0.45,
+      "beta": 0.448,
       "signal_color": "bright_red"
     },
     {
@@ -3014,18 +3014,18 @@
       "industry": "Services",
       "isin": "INE0UIZ01018",
       "slope_data": {
-        "slope": -5.1068,
-        "raw_slope": -23.717,
-        "r2": 0.2153,
+        "slope": -6.72,
+        "raw_slope": -26.1323,
+        "r2": 0.2572,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 500.95,
+        "current": 499.95,
         "high52": 699.1,
-        "pct_from_high": -28.34
+        "pct_from_high": -28.49
       },
-      "beta": 0.929,
-      "signal_color": "gray"
+      "beta": 0.926,
+      "signal_color": "faded_red"
     },
     {
       "name": "Blue Dart Express Ltd.",
@@ -3034,17 +3034,17 @@
       "industry": "Services",
       "isin": "INE233B01017",
       "slope_data": {
-        "slope": -28.4876,
-        "raw_slope": -39.7805,
-        "r2": 0.7161,
+        "slope": -27.6293,
+        "raw_slope": -39.2975,
+        "r2": 0.7031,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 4607.9,
+        "current": 4572.7,
         "high52": 5853.55,
-        "pct_from_high": -21.28
+        "pct_from_high": -21.88
       },
-      "beta": 0.807,
+      "beta": 0.802,
       "signal_color": "bright_red"
     },
     {
@@ -3074,18 +3074,18 @@
       "industry": "Consumer Durables",
       "isin": "INE472A01039",
       "slope_data": {
-        "slope": 6.7432,
-        "raw_slope": 30.0239,
-        "r2": 0.2246,
+        "slope": 8.9988,
+        "raw_slope": 33.7738,
+        "r2": 0.2664,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1763.0,
+        "current": 1759.2,
         "high52": 2006.86,
-        "pct_from_high": -12.15
+        "pct_from_high": -12.34
       },
-      "beta": 1.039,
-      "signal_color": "gray"
+      "beta": 1.034,
+      "signal_color": "faded_green"
     },
     {
       "name": "BlueStone Jewellery and Lifestyle Ltd.",
@@ -3094,17 +3094,17 @@
       "industry": "Consumer Durables",
       "isin": "INE304W01038",
       "slope_data": {
-        "slope": -28.178,
-        "raw_slope": -47.3568,
-        "r2": 0.595,
+        "slope": -29.0425,
+        "raw_slope": -47.9065,
+        "r2": 0.6062,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 679.95,
+        "current": 697.1,
         "high52": 930.4,
-        "pct_from_high": -26.92
+        "pct_from_high": -25.08
       },
-      "beta": 0.441,
+      "beta": 0.45,
       "signal_color": "bright_red"
     },
     {
@@ -3114,17 +3114,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE050A01025",
       "slope_data": {
-        "slope": -29.1482,
-        "raw_slope": -48.1043,
-        "r2": 0.6059,
+        "slope": -28.0853,
+        "raw_slope": -47.4939,
+        "r2": 0.5913,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1304.3,
+        "current": 1320.7,
         "high52": 1885.97,
-        "pct_from_high": -30.84
+        "pct_from_high": -29.97
       },
-      "beta": 1.105,
+      "beta": 1.107,
       "signal_color": "bright_red"
     },
     {
@@ -3194,17 +3194,17 @@
       "industry": "Realty",
       "isin": "INE791I01019",
       "slope_data": {
-        "slope": -1.893,
-        "raw_slope": -18.9577,
-        "r2": 0.0999,
+        "slope": -2.265,
+        "raw_slope": -19.9333,
+        "r2": 0.1136,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 602.25,
+        "current": 605.35,
         "high52": 712.3,
-        "pct_from_high": -15.45
+        "pct_from_high": -15.01
       },
-      "beta": 1.142,
+      "beta": 1.141,
       "signal_color": "gray"
     },
     {
@@ -3214,17 +3214,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE216A01030",
       "slope_data": {
-        "slope": -22.2626,
-        "raw_slope": -36.225,
-        "r2": 0.6146,
+        "slope": -21.4976,
+        "raw_slope": -35.7848,
+        "r2": 0.6007,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 4898.0,
+        "current": 4944.0,
         "high52": 6083.68,
-        "pct_from_high": -19.49
+        "pct_from_high": -18.73
       },
-      "beta": 0.711,
+      "beta": 0.713,
       "signal_color": "bright_red"
     },
     {
@@ -3254,17 +3254,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE421D01022",
       "slope_data": {
-        "slope": -40.9097,
-        "raw_slope": -49.0094,
-        "r2": 0.8347,
+        "slope": -39.5415,
+        "raw_slope": -48.2668,
+        "r2": 0.8192,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 981.4,
+        "current": 994.55,
         "high52": 1226.28,
-        "pct_from_high": -19.97
+        "pct_from_high": -18.9
       },
-      "beta": 0.355,
+      "beta": 0.36,
       "signal_color": "bright_red"
     },
     {
@@ -3274,17 +3274,17 @@
       "industry": "Power",
       "isin": "INE486A01021",
       "slope_data": {
-        "slope": -50.9547,
-        "raw_slope": -56.0707,
-        "r2": 0.9088,
+        "slope": -50.775,
+        "raw_slope": -55.9726,
+        "r2": 0.9071,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 124.55,
+        "current": 125.95,
         "high52": 191.62,
-        "pct_from_high": -35.0
+        "pct_from_high": -34.27
       },
-      "beta": 0.677,
+      "beta": 0.68,
       "signal_color": "bright_red"
     },
     {
@@ -3314,17 +3314,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE536H01010",
       "slope_data": {
-        "slope": -17.1055,
-        "raw_slope": -29.4031,
-        "r2": 0.5818,
+        "slope": -15.3524,
+        "raw_slope": -28.2481,
+        "r2": 0.5435,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 394.65,
+        "current": 388.55,
         "high52": 490.2,
-        "pct_from_high": -19.49
+        "pct_from_high": -20.74
       },
-      "beta": 0.911,
+      "beta": 0.901,
       "signal_color": "bright_red"
     },
     {
@@ -3334,17 +3334,17 @@
       "industry": "Services",
       "isin": "INE925R01014",
       "slope_data": {
-        "slope": -47.8398,
-        "raw_slope": -55.7027,
-        "r2": 0.8588,
+        "slope": -46.3653,
+        "raw_slope": -54.8428,
+        "r2": 0.8454,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 213.52,
+        "current": 215.05,
         "high52": 348.87,
-        "pct_from_high": -38.8
+        "pct_from_high": -38.36
       },
-      "beta": 0.531,
+      "beta": 0.533,
       "signal_color": "bright_red"
     },
     {
@@ -3374,17 +3374,17 @@
       "industry": "Financial Services",
       "isin": "INE007A01025",
       "slope_data": {
-        "slope": -7.0028,
-        "raw_slope": -23.4356,
-        "r2": 0.2988,
+        "slope": -8.2272,
+        "raw_slope": -25.0721,
+        "r2": 0.3281,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 3919.8,
+        "current": 3940.4,
         "high52": 4811.92,
-        "pct_from_high": -18.54
+        "pct_from_high": -18.11
       },
-      "beta": 0.45,
+      "beta": 0.451,
       "signal_color": "faded_red"
     },
     {
@@ -3434,17 +3434,17 @@
       "industry": "Financial Services",
       "isin": "INE477A01020",
       "slope_data": {
-        "slope": -7.8459,
-        "raw_slope": -23.2874,
-        "r2": 0.3369,
+        "slope": -6.9509,
+        "raw_slope": -22.3666,
+        "r2": 0.3108,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 775.85,
+        "current": 784.7,
         "high52": 941.59,
-        "pct_from_high": -17.6
+        "pct_from_high": -16.66
       },
-      "beta": 0.703,
+      "beta": 0.706,
       "signal_color": "faded_red"
     },
     {
@@ -3474,17 +3474,17 @@
       "industry": "Financial Services",
       "isin": "INE01TY01017",
       "slope_data": {
-        "slope": -28.8116,
-        "raw_slope": -47.4852,
-        "r2": 0.6068,
+        "slope": -29.592,
+        "raw_slope": -47.8992,
+        "r2": 0.6178,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 132.04,
+        "current": 131.02,
         "high52": 157.23,
-        "pct_from_high": -16.02
+        "pct_from_high": -16.67
       },
-      "beta": 0.493,
+      "beta": 0.488,
       "signal_color": "bright_red"
     },
     {
@@ -3494,17 +3494,17 @@
       "industry": "Financial Services",
       "isin": "INE218I01013",
       "slope_data": {
-        "slope": -26.7264,
-        "raw_slope": -42.6748,
-        "r2": 0.6263,
+        "slope": -26.4409,
+        "raw_slope": -42.4515,
+        "r2": 0.6229,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 218.71,
+        "current": 214.82,
         "high52": 309.03,
-        "pct_from_high": -29.23
+        "pct_from_high": -30.49
       },
-      "beta": 1.233,
+      "beta": 1.222,
       "signal_color": "bright_red"
     },
     {
@@ -3514,15 +3514,15 @@
       "industry": "Information Technology",
       "isin": "INE0ILV01024",
       "slope_data": {
-        "slope": 0.0,
-        "raw_slope": 0.5584,
+        "slope": 0.0001,
+        "raw_slope": 0.6533,
         "r2": 0.0001,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 504.8,
+        "current": 505.95,
         "high52": 725.25,
-        "pct_from_high": -30.4
+        "pct_from_high": -30.24
       },
       "beta": 0.578,
       "signal_color": "gray"
@@ -3534,17 +3534,17 @@
       "industry": "Healthcare",
       "isin": "INE475E01026",
       "slope_data": {
-        "slope": -22.8559,
-        "raw_slope": -47.5108,
-        "r2": 0.4811,
+        "slope": -24.1523,
+        "raw_slope": -48.6045,
+        "r2": 0.4969,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2045.8,
+        "current": 2064.5,
         "high52": 2867.4,
-        "pct_from_high": -28.65
+        "pct_from_high": -28.0
       },
-      "beta": 0.654,
+      "beta": 0.656,
       "signal_color": "faded_red"
     },
     {
@@ -3554,17 +3554,17 @@
       "industry": "Financial Services",
       "isin": "INE180C01042",
       "slope_data": {
-        "slope": -0.1059,
-        "raw_slope": -6.9701,
-        "r2": 0.0152,
+        "slope": -0.2097,
+        "raw_slope": -8.8131,
+        "r2": 0.0238,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 215.18,
+        "current": 215.41,
         "high52": 279.9,
-        "pct_from_high": -23.12
+        "pct_from_high": -23.04
       },
-      "beta": 0.898,
+      "beta": 0.895,
       "signal_color": "gray"
     },
     {
@@ -3574,17 +3574,17 @@
       "industry": "Capital Goods",
       "isin": "INE120A01034",
       "slope_data": {
-        "slope": -2.0037,
-        "raw_slope": -18.9176,
-        "r2": 0.1059,
+        "slope": -2.6007,
+        "raw_slope": -20.5962,
+        "r2": 0.1263,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1024.4,
+        "current": 1016.8,
         "high52": 1296.5,
-        "pct_from_high": -20.99
+        "pct_from_high": -21.57
       },
-      "beta": 0.721,
+      "beta": 0.716,
       "signal_color": "gray"
     },
     {
@@ -3594,17 +3594,17 @@
       "industry": "Consumer Services",
       "isin": "INE290S01011",
       "slope_data": {
-        "slope": -9.6747,
-        "raw_slope": -33.4866,
-        "r2": 0.2889,
+        "slope": -10.1034,
+        "raw_slope": -34.0292,
+        "r2": 0.2969,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2572.1,
+        "current": 2543.7,
         "high52": 3191.3,
-        "pct_from_high": -19.4
+        "pct_from_high": -20.29
       },
-      "beta": 1.079,
+      "beta": 1.073,
       "signal_color": "faded_red"
     },
     {
@@ -3654,17 +3654,17 @@
       "industry": "Consumer Durables",
       "isin": "INE0LMW01024",
       "slope_data": {
-        "slope": 0.6992,
-        "raw_slope": 12.5447,
-        "r2": 0.0557,
+        "slope": 0.628,
+        "raw_slope": 12.0704,
+        "r2": 0.052,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 364.35,
+        "current": 358.1,
         "high52": 601.64,
-        "pct_from_high": -39.44
+        "pct_from_high": -40.48
       },
-      "beta": 0.743,
+      "beta": 0.734,
       "signal_color": "gray"
     },
     {
@@ -3754,17 +3754,17 @@
       "industry": "Consumer Durables",
       "isin": "INE739E01017",
       "slope_data": {
-        "slope": -40.0069,
-        "raw_slope": -54.7885,
-        "r2": 0.7302,
+        "slope": -38.7658,
+        "raw_slope": -54.0543,
+        "r2": 0.7172,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 4990.0,
+        "current": 4993.5,
         "high52": 6585.47,
-        "pct_from_high": -24.23
+        "pct_from_high": -24.17
       },
-      "beta": 0.864,
+      "beta": 0.861,
       "signal_color": "bright_red"
     },
     {
@@ -3774,17 +3774,17 @@
       "industry": "Consumer Services",
       "isin": "INE427F01016",
       "slope_data": {
-        "slope": -0.2008,
-        "raw_slope": -6.189,
-        "r2": 0.0324,
+        "slope": -0.1472,
+        "raw_slope": -5.6103,
+        "r2": 0.0262,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 886.85,
+        "current": 875.9,
         "high52": 911.41,
-        "pct_from_high": -2.69
+        "pct_from_high": -3.9
       },
-      "beta": 0.791,
+      "beta": 0.782,
       "signal_color": "gray"
     },
     {
@@ -3794,17 +3794,17 @@
       "industry": "Chemicals",
       "isin": "INE085A01013",
       "slope_data": {
-        "slope": -38.7375,
-        "raw_slope": -46.0928,
-        "r2": 0.8404,
+        "slope": -39.3729,
+        "raw_slope": -46.5249,
+        "r2": 0.8463,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 353.15,
+        "current": 353.2,
         "high52": 477.28,
-        "pct_from_high": -26.01
+        "pct_from_high": -26.0
       },
-      "beta": 0.836,
+      "beta": 0.834,
       "signal_color": "bright_red"
     },
     {
@@ -3834,17 +3834,17 @@
       "industry": "Financial Services",
       "isin": "INE102B01014",
       "slope_data": {
-        "slope": -13.3865,
-        "raw_slope": -27.2155,
-        "r2": 0.4919,
+        "slope": -12.1211,
+        "raw_slope": -26.321,
+        "r2": 0.4605,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 771.8,
+        "current": 770.65,
         "high52": 850.3,
-        "pct_from_high": -9.23
+        "pct_from_high": -9.37
       },
-      "beta": 1.173,
+      "beta": 1.168,
       "signal_color": "faded_red"
     },
     {
@@ -3854,17 +3854,17 @@
       "industry": "Financial Services",
       "isin": "INE149A01033",
       "slope_data": {
-        "slope": -22.6214,
-        "raw_slope": -37.111,
-        "r2": 0.6096,
+        "slope": -22.3785,
+        "raw_slope": -36.9658,
+        "r2": 0.6054,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1382.4,
+        "current": 1401.6,
         "high52": 1938.57,
-        "pct_from_high": -28.69
+        "pct_from_high": -27.7
       },
-      "beta": 1.228,
+      "beta": 1.231,
       "signal_color": "bright_red"
     },
     {
@@ -3874,17 +3874,17 @@
       "industry": "Financial Services",
       "isin": "INE121A01024",
       "slope_data": {
-        "slope": -3.2152,
-        "raw_slope": -23.7145,
-        "r2": 0.1356,
+        "slope": -3.2328,
+        "raw_slope": -23.7555,
+        "r2": 0.1361,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1732.7,
+        "current": 1716.8,
         "high52": 1940.0,
-        "pct_from_high": -10.69
+        "pct_from_high": -11.51
       },
-      "beta": 1.608,
+      "beta": 1.598,
       "signal_color": "gray"
     },
     {
@@ -3945,17 +3945,17 @@
       "industry": "Chemicals",
       "isin": "INE227W01023",
       "slope_data": {
-        "slope": -17.9562,
-        "raw_slope": -40.2892,
-        "r2": 0.4457,
+        "slope": -21.0455,
+        "raw_slope": -42.3995,
+        "r2": 0.4964,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 669.15,
-        "high52": 911.84,
-        "pct_from_high": -26.62
+        "current": 668.05,
+        "high52": 908.46,
+        "pct_from_high": -26.46
       },
-      "beta": 0.836,
+      "beta": 0.833,
       "signal_color": "faded_red"
     },
     {
@@ -4025,17 +4025,17 @@
       "industry": "Healthcare",
       "isin": "INE03QK01018",
       "slope_data": {
-        "slope": 11.8265,
-        "raw_slope": 29.144,
-        "r2": 0.4058,
+        "slope": 12.9642,
+        "raw_slope": 32.2582,
+        "r2": 0.4019,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 515.6,
-        "high52": 574.7,
-        "pct_from_high": -10.28
+        "current": 549.35,
+        "high52": 564.4,
+        "pct_from_high": -2.67
       },
-      "beta": 0.724,
+      "beta": 0.746,
       "signal_color": "faded_green"
     },
     {
@@ -4085,17 +4085,17 @@
       "industry": "Healthcare",
       "isin": "INE338H01029",
       "slope_data": {
-        "slope": -32.4932,
-        "raw_slope": -55.2601,
-        "r2": 0.588,
+        "slope": -36.6914,
+        "raw_slope": -57.3101,
+        "r2": 0.6402,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 567.35,
+        "current": 557.1,
         "high52": 793.75,
-        "pct_from_high": -28.52
+        "pct_from_high": -29.81
       },
-      "beta": 0.782,
+      "beta": 0.773,
       "signal_color": "bright_red"
     },
     {
@@ -4125,17 +4125,17 @@
       "industry": "Chemicals",
       "isin": "INE169A01031",
       "slope_data": {
-        "slope": -5.7901,
-        "raw_slope": -25.4041,
-        "r2": 0.2279,
+        "slope": -4.9656,
+        "raw_slope": -24.2378,
+        "r2": 0.2049,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1952.0,
+        "current": 1985.2,
         "high52": 2396.41,
-        "pct_from_high": -18.54
+        "pct_from_high": -17.16
       },
-      "beta": 1.023,
+      "beta": 1.025,
       "signal_color": "gray"
     },
     {
@@ -4145,17 +4145,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE00LO01017",
       "slope_data": {
-        "slope": 13.0342,
-        "raw_slope": 37.8537,
-        "r2": 0.3443,
+        "slope": 12.8138,
+        "raw_slope": 37.3378,
+        "r2": 0.3432,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 12164.0,
-        "high52": 12368.0,
-        "pct_from_high": -1.65
+        "current": 12397.0,
+        "high52": 12397.0,
+        "pct_from_high": 0.0
       },
-      "beta": 0.846,
+      "beta": 0.85,
       "signal_color": "faded_green"
     },
     {
@@ -4225,17 +4225,17 @@
       "industry": "Capital Goods",
       "isin": "INE298A01020",
       "slope_data": {
-        "slope": -53.6539,
-        "raw_slope": -58.7524,
-        "r2": 0.9132,
+        "slope": -52.9993,
+        "raw_slope": -58.3412,
+        "r2": 0.9084,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 4321.0,
+        "current": 4320.0,
         "high52": 5977.92,
-        "pct_from_high": -27.72
+        "pct_from_high": -27.73
       },
-      "beta": 0.586,
+      "beta": 0.584,
       "signal_color": "bright_red"
     },
     {
@@ -4265,17 +4265,17 @@
       "industry": "Information Technology",
       "isin": "INE136B01020",
       "slope_data": {
-        "slope": 126.4399,
-        "raw_slope": 177.0062,
-        "r2": 0.7143,
+        "slope": 127.0477,
+        "raw_slope": 177.8957,
+        "r2": 0.7142,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1332.1,
-        "high52": 1332.1,
+        "current": 1384.8,
+        "high52": 1384.8,
         "pct_from_high": 0.0
       },
-      "beta": 0.923,
+      "beta": 0.935,
       "signal_color": "bright_green"
     },
     {
@@ -4325,17 +4325,17 @@
       "industry": "Realty",
       "isin": "INE271C01023",
       "slope_data": {
-        "slope": 36.9548,
-        "raw_slope": 66.2828,
-        "r2": 0.5575,
+        "slope": 39.0491,
+        "raw_slope": 68.5209,
+        "r2": 0.5699,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 799.0,
+        "current": 786.0,
         "high52": 810.0,
-        "pct_from_high": -1.36
+        "pct_from_high": -2.96
       },
-      "beta": 1.481,
+      "beta": 1.469,
       "signal_color": "bright_green"
     },
     {
@@ -4345,17 +4345,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE321T01012",
       "slope_data": {
-        "slope": -5.4996,
-        "raw_slope": -23.6618,
-        "r2": 0.2324,
+        "slope": -3.8235,
+        "raw_slope": -21.3129,
+        "r2": 0.1794,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2258.1,
+        "current": 2349.5,
         "high52": 2669.47,
-        "pct_from_high": -15.41
+        "pct_from_high": -11.99
       },
-      "beta": 0.875,
+      "beta": 0.888,
       "signal_color": "gray"
     },
     {
@@ -4365,15 +4365,15 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE016A01026",
       "slope_data": {
-        "slope": -1.0874,
-        "raw_slope": -12.2021,
-        "r2": 0.0891,
+        "slope": -0.5832,
+        "raw_slope": -9.9031,
+        "r2": 0.0589,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 406.0,
+        "current": 408.0,
         "high52": 513.85,
-        "pct_from_high": -20.99
+        "pct_from_high": -20.6
       },
       "beta": 0.876,
       "signal_color": "gray"
@@ -4385,17 +4385,17 @@
       "industry": "Construction Materials",
       "isin": "INE00R701025",
       "slope_data": {
-        "slope": -43.3418,
-        "raw_slope": -54.1189,
-        "r2": 0.8009,
+        "slope": -43.9704,
+        "raw_slope": -54.5127,
+        "r2": 0.8066,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1452.3,
+        "current": 1439.8,
         "high52": 2219.55,
-        "pct_from_high": -34.57
+        "pct_from_high": -35.13
       },
-      "beta": 1.163,
+      "beta": 1.157,
       "signal_color": "bright_red"
     },
     {
@@ -4425,17 +4425,17 @@
       "industry": "Information Technology",
       "isin": "INE365B01017",
       "slope_data": {
-        "slope": -33.7874,
-        "raw_slope": -42.7657,
-        "r2": 0.7901,
+        "slope": -33.3105,
+        "raw_slope": -42.4338,
+        "r2": 0.785,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 700.4,
+        "current": 713.6,
         "high52": 894.68,
-        "pct_from_high": -21.72
+        "pct_from_high": -20.24
       },
-      "beta": 1.321,
+      "beta": 1.324,
       "signal_color": "bright_red"
     },
     {
@@ -4445,17 +4445,17 @@
       "industry": "Chemicals",
       "isin": "INE501A01019",
       "slope_data": {
-        "slope": -8.6524,
-        "raw_slope": -36.193,
-        "r2": 0.2391,
+        "slope": -6.3941,
+        "raw_slope": -32.9662,
+        "r2": 0.194,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1521.5,
+        "current": 1512.0,
         "high52": 1653.03,
-        "pct_from_high": -7.96
+        "pct_from_high": -8.53
       },
-      "beta": 1.406,
+      "beta": 1.399,
       "signal_color": "gray"
     },
     {
@@ -4545,17 +4545,17 @@
       "industry": "Construction",
       "isin": "INE917M01012",
       "slope_data": {
-        "slope": -14.0373,
-        "raw_slope": -27.1256,
-        "r2": 0.5175,
+        "slope": -13.5767,
+        "raw_slope": -26.6264,
+        "r2": 0.5099,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 388.2,
+        "current": 383.25,
         "high52": 486.14,
-        "pct_from_high": -20.15
+        "pct_from_high": -21.16
       },
-      "beta": 0.843,
+      "beta": 0.835,
       "signal_color": "bright_red"
     },
     {
@@ -4585,17 +4585,17 @@
       "industry": "Consumer Durables",
       "isin": "INE935N01020",
       "slope_data": {
-        "slope": -17.782,
-        "raw_slope": -37.9092,
-        "r2": 0.4691,
+        "slope": -16.7504,
+        "raw_slope": -37.2467,
+        "r2": 0.4497,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 12785.0,
+        "current": 13477.0,
         "high52": 14978.47,
-        "pct_from_high": -14.64
+        "pct_from_high": -10.02
       },
-      "beta": 1.241,
+      "beta": 1.258,
       "signal_color": "faded_red"
     },
     {
@@ -4605,17 +4605,17 @@
       "industry": "Healthcare",
       "isin": "INE943P01029",
       "slope_data": {
-        "slope": 3.8238,
-        "raw_slope": 24.9634,
-        "r2": 0.1532,
+        "slope": 4.0506,
+        "raw_slope": 25.6184,
+        "r2": 0.1581,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 551.5,
+        "current": 560.7,
         "high52": 611.45,
-        "pct_from_high": -9.8
+        "pct_from_high": -8.3
       },
-      "beta": 0.394,
+      "beta": 0.398,
       "signal_color": "gray"
     },
     {
@@ -4625,17 +4625,17 @@
       "industry": "Healthcare",
       "isin": "INE600L01024",
       "slope_data": {
-        "slope": 5.2998,
-        "raw_slope": 16.3451,
-        "r2": 0.3242,
+        "slope": 5.0664,
+        "raw_slope": 15.9308,
+        "r2": 0.318,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1991.0,
+        "current": 2006.6,
         "high52": 2040.5,
-        "pct_from_high": -2.43
+        "pct_from_high": -1.66
       },
-      "beta": 0.357,
+      "beta": 0.359,
       "signal_color": "faded_green"
     },
     {
@@ -4676,17 +4676,17 @@
       "industry": "Capital Goods",
       "isin": "INE221B01012",
       "slope_data": {
-        "slope": 80.5937,
-        "raw_slope": 116.0112,
-        "r2": 0.6947,
+        "slope": 80.3588,
+        "raw_slope": 115.747,
+        "r2": 0.6943,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 14707.0,
+        "current": 14454.0,
         "high52": 14879.0,
-        "pct_from_high": -1.16
+        "pct_from_high": -2.86
       },
-      "beta": 1.058,
+      "beta": 1.048,
       "signal_color": "bright_green"
     },
     {
@@ -4696,15 +4696,15 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE126A01031",
       "slope_data": {
-        "slope": -41.6918,
-        "raw_slope": -53.022,
-        "r2": 0.7863,
+        "slope": -41.3723,
+        "raw_slope": -52.8709,
+        "r2": 0.7825,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 660.1,
+        "current": 664.9,
         "high52": 1068.7,
-        "pct_from_high": -38.23
+        "pct_from_high": -37.78
       },
       "beta": 0.933,
       "signal_color": "bright_red"
@@ -4716,17 +4716,17 @@
       "industry": "Consumer Services",
       "isin": "INE230A01023",
       "slope_data": {
-        "slope": 0.9527,
-        "raw_slope": 15.128,
-        "r2": 0.063,
+        "slope": 1.9654,
+        "raw_slope": 19.8504,
+        "r2": 0.099,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 351.25,
+        "current": 353.45,
         "high52": 379.53,
-        "pct_from_high": -7.45
+        "pct_from_high": -6.87
       },
-      "beta": 1.076,
+      "beta": 1.075,
       "signal_color": "gray"
     },
     {
@@ -4756,17 +4756,17 @@
       "industry": "Financial Services",
       "isin": "INE532F01054",
       "slope_data": {
-        "slope": 1.4588,
-        "raw_slope": 17.5398,
-        "r2": 0.0832,
+        "slope": 0.7932,
+        "raw_slope": 14.1109,
+        "r2": 0.0562,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 118.22,
+        "current": 118.49,
         "high52": 142.73,
-        "pct_from_high": -17.17
+        "pct_from_high": -16.98
       },
-      "beta": 1.317,
+      "beta": 1.313,
       "signal_color": "gray"
     },
     {
@@ -4776,17 +4776,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE066A01021",
       "slope_data": {
-        "slope": -0.4267,
-        "raw_slope": -9.7516,
-        "r2": 0.0438,
+        "slope": -0.2866,
+        "raw_slope": -8.6191,
+        "r2": 0.0333,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 8100.0,
+        "current": 8110.0,
         "high52": 8336.0,
-        "pct_from_high": -2.83
+        "pct_from_high": -2.71
       },
-      "beta": 1.215,
+      "beta": 1.211,
       "signal_color": "gray"
     },
     {
@@ -4796,17 +4796,17 @@
       "industry": "Capital Goods",
       "isin": "INE205B01031",
       "slope_data": {
-        "slope": 1.1961,
-        "raw_slope": 12.7377,
-        "r2": 0.0939,
+        "slope": 1.044,
+        "raw_slope": 12.1263,
+        "r2": 0.0861,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 439.4,
+        "current": 436.35,
         "high52": 560.44,
-        "pct_from_high": -21.6
+        "pct_from_high": -22.14
       },
-      "beta": 1.404,
+      "beta": 1.397,
       "signal_color": "gray"
     },
     {
@@ -4816,17 +4816,17 @@
       "industry": "Consumer Services",
       "isin": "INE02YR01019",
       "slope_data": {
-        "slope": -4.3238,
-        "raw_slope": -38.6135,
-        "r2": 0.112,
+        "slope": -7.0237,
+        "raw_slope": -43.909,
+        "r2": 0.16,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 136.73,
+        "current": 135.11,
         "high52": 211.54,
-        "pct_from_high": -35.36
+        "pct_from_high": -36.13
       },
-      "beta": 1.037,
+      "beta": 1.028,
       "signal_color": "gray"
     },
     {
@@ -4836,17 +4836,17 @@
       "industry": "Capital Goods",
       "isin": "INE086A01029",
       "slope_data": {
-        "slope": -10.6244,
-        "raw_slope": -33.8262,
-        "r2": 0.3141,
+        "slope": -12.2987,
+        "raw_slope": -35.6494,
+        "r2": 0.345,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 62.14,
+        "current": 62.49,
         "high52": 92.45,
-        "pct_from_high": -32.79
+        "pct_from_high": -32.41
       },
-      "beta": 1.113,
+      "beta": 1.112,
       "signal_color": "faded_red"
     },
     {
@@ -4856,17 +4856,17 @@
       "industry": "Capital Goods",
       "isin": "INE285A01027",
       "slope_data": {
-        "slope": -8.3188,
-        "raw_slope": -26.8062,
-        "r2": 0.3103,
+        "slope": -8.8737,
+        "raw_slope": -27.3603,
+        "r2": 0.3243,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 568.8,
+        "current": 562.0,
         "high52": 642.4,
-        "pct_from_high": -11.46
+        "pct_from_high": -12.52
       },
-      "beta": 1.094,
+      "beta": 1.085,
       "signal_color": "faded_red"
     },
     {
@@ -4876,17 +4876,17 @@
       "industry": "Chemicals",
       "isin": "INE236E01022",
       "slope_data": {
-        "slope": -0.1316,
-        "raw_slope": -10.3138,
-        "r2": 0.0128,
+        "slope": -0.3604,
+        "raw_slope": -14.2283,
+        "r2": 0.0253,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 286.8,
-        "high52": 394.85,
-        "pct_from_high": -27.36
+        "current": 280.6,
+        "high52": 392.9,
+        "pct_from_high": -28.58
       },
-      "beta": 0.968,
+      "beta": 0.957,
       "signal_color": "gray"
     },
     {
@@ -4896,15 +4896,15 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE548C01032",
       "slope_data": {
-        "slope": 0.3018,
-        "raw_slope": 9.4464,
-        "r2": 0.032,
+        "slope": 0.642,
+        "raw_slope": 12.3165,
+        "r2": 0.0521,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 417.35,
+        "current": 420.0,
         "high52": 532.76,
-        "pct_from_high": -21.66
+        "pct_from_high": -21.16
       },
       "beta": 0.69,
       "signal_color": "gray"
@@ -4916,17 +4916,17 @@
       "industry": "Healthcare",
       "isin": "INE168P01015",
       "slope_data": {
-        "slope": 21.6538,
-        "raw_slope": 61.8127,
-        "r2": 0.3503,
+        "slope": 23.5023,
+        "raw_slope": 64.2757,
+        "r2": 0.3656,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2210.6,
+        "current": 2231.2,
         "high52": 2361.7,
-        "pct_from_high": -6.4
+        "pct_from_high": -5.53
       },
-      "beta": 0.515,
+      "beta": 0.516,
       "signal_color": "faded_green"
     },
     {
@@ -4956,17 +4956,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE913H01037",
       "slope_data": {
-        "slope": -23.1763,
-        "raw_slope": -43.5579,
-        "r2": 0.5321,
+        "slope": -23.5852,
+        "raw_slope": -43.803,
+        "r2": 0.5384,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2529.9,
+        "current": 2505.4,
         "high52": 3029.5,
-        "pct_from_high": -16.49
+        "pct_from_high": -17.3
       },
-      "beta": 0.887,
+      "beta": 0.88,
       "signal_color": "bright_red"
     },
     {
@@ -4976,7 +4976,7 @@
       "industry": "Construction",
       "isin": "INE510A01028",
       "slope_data": {
-        "slope": 72.4542,
+        "slope": 72.4541,
         "raw_slope": 123.454,
         "r2": 0.5869,
         "above_threshold": true
@@ -4996,17 +4996,17 @@
       "industry": "Consumer Services",
       "isin": "INE010601016",
       "slope_data": {
-        "slope": 68.448,
-        "raw_slope": 150.8481,
-        "r2": 0.4538,
+        "slope": 62.0873,
+        "raw_slope": 142.5119,
+        "r2": 0.4357,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1768.6,
+        "current": 1773.2,
         "high52": 2114.9,
-        "pct_from_high": -16.37
+        "pct_from_high": -16.16
       },
-      "beta": 0.424,
+      "beta": 0.423,
       "signal_color": "faded_green"
     },
     {
@@ -5056,18 +5056,18 @@
       "industry": "Healthcare",
       "isin": "INE406M01024",
       "slope_data": {
-        "slope": -7.3515,
-        "raw_slope": -27.9968,
-        "r2": 0.2626,
+        "slope": -6.0044,
+        "raw_slope": -26.1961,
+        "r2": 0.2292,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1279.0,
+        "current": 1321.7,
         "high52": 1692.22,
-        "pct_from_high": -24.42
+        "pct_from_high": -21.9
       },
-      "beta": 0.562,
-      "signal_color": "faded_red"
+      "beta": 0.573,
+      "signal_color": "gray"
     },
     {
       "name": "Escorts Kubota Ltd.",
@@ -5136,17 +5136,17 @@
       "industry": "Consumer Durables",
       "isin": "INE0KCE01017",
       "slope_data": {
-        "slope": -25.9516,
-        "raw_slope": -52.8637,
-        "r2": 0.4909,
+        "slope": -23.5873,
+        "raw_slope": -51.4144,
+        "r2": 0.4588,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 393.2,
+        "current": 398.8,
         "high52": 652.8,
-        "pct_from_high": -39.77
+        "pct_from_high": -38.91
       },
-      "beta": 0.746,
+      "beta": 0.749,
       "signal_color": "faded_red"
     },
     {
@@ -5176,17 +5176,17 @@
       "industry": "Consumer Services",
       "isin": "INE388Y01029",
       "slope_data": {
-        "slope": 14.067,
-        "raw_slope": 27.693,
-        "r2": 0.508,
+        "slope": 14.5743,
+        "raw_slope": 28.2798,
+        "r2": 0.5154,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 355.05,
+        "current": 363.0,
         "high52": 365.2,
-        "pct_from_high": -2.78
+        "pct_from_high": -0.6
       },
-      "beta": 0.914,
+      "beta": 0.919,
       "signal_color": "bright_green"
     },
     {
@@ -5216,15 +5216,15 @@
       "industry": "Financial Services",
       "isin": "INE171A01029",
       "slope_data": {
-        "slope": -0.0005,
-        "raw_slope": -0.8881,
-        "r2": 0.0005,
+        "slope": 0.0,
+        "raw_slope": 0.2566,
+        "r2": 0.0,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 355.9,
+        "current": 358.5,
         "high52": 377.6,
-        "pct_from_high": -5.75
+        "pct_from_high": -5.06
       },
       "beta": 0.863,
       "signal_color": "gray"
@@ -5236,17 +5236,17 @@
       "industry": "Chemicals",
       "isin": "INE188A01015",
       "slope_data": {
-        "slope": -8.5844,
-        "raw_slope": -27.7499,
-        "r2": 0.3094,
+        "slope": -7.8756,
+        "raw_slope": -26.9659,
+        "r2": 0.2921,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 775.3,
+        "current": 774.7,
         "high52": 997.8,
-        "pct_from_high": -22.3
+        "pct_from_high": -22.36
       },
-      "beta": 1.134,
+      "beta": 1.13,
       "signal_color": "faded_red"
     },
     {
@@ -5256,17 +5256,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE737H01014",
       "slope_data": {
-        "slope": -15.1877,
-        "raw_slope": -45.9515,
-        "r2": 0.3305,
+        "slope": -13.6589,
+        "raw_slope": -44.4148,
+        "r2": 0.3075,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2044.6,
+        "current": 2022.4,
         "high52": 2645.9,
-        "pct_from_high": -22.73
+        "pct_from_high": -23.56
       },
-      "beta": 1.149,
+      "beta": 1.141,
       "signal_color": "faded_red"
     },
     {
@@ -5276,9 +5276,9 @@
       "industry": "Capital Goods",
       "isin": "INE235A01022",
       "slope_data": {
-        "slope": 0.8451,
-        "raw_slope": 23.6105,
-        "r2": 0.0358,
+        "slope": 0.3631,
+        "raw_slope": 17.2617,
+        "r2": 0.021,
         "above_threshold": true
       },
       "high52_data": {
@@ -5286,7 +5286,7 @@
         "high52": 1483.5,
         "pct_from_high": -20.85
       },
-      "beta": 0.843,
+      "beta": 0.839,
       "signal_color": "gray"
     },
     {
@@ -5316,17 +5316,17 @@
       "industry": "Services",
       "isin": "INE684F01012",
       "slope_data": {
-        "slope": 0.1971,
-        "raw_slope": 8.9692,
-        "r2": 0.022,
+        "slope": 0.2047,
+        "raw_slope": 9.0927,
+        "r2": 0.0225,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 292.25,
+        "current": 297.15,
         "high52": 348.64,
-        "pct_from_high": -16.17
+        "pct_from_high": -14.77
       },
-      "beta": 0.963,
+      "beta": 0.967,
       "signal_color": "gray"
     },
     {
@@ -5336,17 +5336,17 @@
       "industry": "Financial Services",
       "isin": "INE128S01021",
       "slope_data": {
-        "slope": -49.988,
-        "raw_slope": -64.1394,
-        "r2": 0.7794,
+        "slope": -51.5667,
+        "raw_slope": -65.313,
+        "r2": 0.7895,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 370.8,
+        "current": 368.8,
         "high52": 589.41,
-        "pct_from_high": -37.09
+        "pct_from_high": -37.43
       },
-      "beta": 1.153,
+      "beta": 1.149,
       "signal_color": "bright_red"
     },
     {
@@ -5356,18 +5356,18 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE451A01017",
       "slope_data": {
-        "slope": 10.509,
-        "raw_slope": 42.772,
-        "r2": 0.2457,
+        "slope": 12.6401,
+        "raw_slope": 47.4518,
+        "r2": 0.2664,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 22945.0,
+        "current": 22720.0,
         "high52": 25702.88,
-        "pct_from_high": -10.73
+        "pct_from_high": -11.61
       },
-      "beta": 1.696,
-      "signal_color": "gray"
+      "beta": 1.685,
+      "signal_color": "faded_green"
     },
     {
       "name": "Fortis Healthcare Ltd.",
@@ -5376,17 +5376,17 @@
       "industry": "Healthcare",
       "isin": "INE061F01013",
       "slope_data": {
-        "slope": -26.8903,
-        "raw_slope": -46.994,
-        "r2": 0.5722,
+        "slope": -24.3113,
+        "raw_slope": -45.5494,
+        "r2": 0.5337,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 860.5,
+        "current": 871.0,
         "high52": 989.3,
-        "pct_from_high": -13.02
+        "pct_from_high": -11.96
       },
-      "beta": 0.718,
+      "beta": 0.721,
       "signal_color": "bright_red"
     },
     {
@@ -5496,17 +5496,17 @@
       "industry": "Services",
       "isin": "INE776C01039",
       "slope_data": {
-        "slope": -2.3139,
-        "raw_slope": -18.5482,
-        "r2": 0.1247,
+        "slope": -1.7422,
+        "raw_slope": -16.8076,
+        "r2": 0.1037,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 99.56,
+        "current": 98.64,
         "high52": 114.98,
-        "pct_from_high": -13.41
+        "pct_from_high": -14.21
       },
-      "beta": 1.423,
+      "beta": 1.415,
       "signal_color": "gray"
     },
     {
@@ -5516,17 +5516,17 @@
       "industry": "Power",
       "isin": "INE0CU601026",
       "slope_data": {
-        "slope": -4.3912,
-        "raw_slope": -18.5462,
-        "r2": 0.2368,
+        "slope": -4.7927,
+        "raw_slope": -19.2014,
+        "r2": 0.2496,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 86.37,
+        "current": 88.57,
         "high52": 121.97,
-        "pct_from_high": -29.19
+        "pct_from_high": -27.38
       },
-      "beta": 1.071,
+      "beta": 1.078,
       "signal_color": "gray"
     },
     {
@@ -5536,17 +5536,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE524A01029",
       "slope_data": {
-        "slope": 0.53,
-        "raw_slope": 11.5022,
-        "r2": 0.0461,
+        "slope": 0.6079,
+        "raw_slope": 12.0645,
+        "r2": 0.0504,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1445.9,
+        "current": 1443.5,
         "high52": 1641.2,
-        "pct_from_high": -11.9
+        "pct_from_high": -12.05
       },
-      "beta": 1.1,
+      "beta": 1.096,
       "signal_color": "gray"
     },
     {
@@ -5556,17 +5556,17 @@
       "industry": "Capital Goods",
       "isin": "INE297H01019",
       "slope_data": {
-        "slope": -8.8784,
-        "raw_slope": -25.6465,
-        "r2": 0.3462,
+        "slope": -9.4444,
+        "raw_slope": -26.1146,
+        "r2": 0.3617,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 542.35,
+        "current": 551.3,
         "high52": 923.7,
-        "pct_from_high": -41.29
+        "pct_from_high": -40.32
       },
-      "beta": 0.908,
+      "beta": 0.912,
       "signal_color": "faded_red"
     },
     {
@@ -5616,17 +5616,17 @@
       "industry": "Financial Services",
       "isin": "INE481Y01014",
       "slope_data": {
-        "slope": -2.2843,
-        "raw_slope": -12.4746,
-        "r2": 0.1831,
+        "slope": -2.1469,
+        "raw_slope": -12.1999,
+        "r2": 0.176,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 334.9,
+        "current": 331.2,
         "high52": 394.12,
-        "pct_from_high": -15.03
+        "pct_from_high": -15.96
       },
-      "beta": 0.699,
+      "beta": 0.693,
       "signal_color": "gray"
     },
     {
@@ -5636,18 +5636,18 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE322A01010",
       "slope_data": {
-        "slope": -4.6867,
-        "raw_slope": -14.6562,
-        "r2": 0.3198,
+        "slope": -3.1355,
+        "raw_slope": -12.708,
+        "r2": 0.2467,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 7542.5,
+        "current": 7651.0,
         "high52": 8730.08,
-        "pct_from_high": -13.6
+        "pct_from_high": -12.36
       },
-      "beta": 0.453,
-      "signal_color": "faded_red"
+      "beta": 0.457,
+      "signal_color": "gray"
     },
     {
       "name": "Gland Pharma Ltd.",
@@ -5656,17 +5656,17 @@
       "industry": "Healthcare",
       "isin": "INE068V01023",
       "slope_data": {
-        "slope": 85.245,
-        "raw_slope": 107.519,
-        "r2": 0.7928,
+        "slope": 83.5569,
+        "raw_slope": 105.0186,
+        "r2": 0.7956,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 3438.4,
+        "current": 3452.3,
         "high52": 3506.8,
-        "pct_from_high": -1.95
+        "pct_from_high": -1.55
       },
-      "beta": 0.581,
+      "beta": 0.58,
       "signal_color": "bright_green"
     },
     {
@@ -5676,17 +5676,17 @@
       "industry": "Healthcare",
       "isin": "INE159A01016",
       "slope_data": {
-        "slope": -0.4977,
-        "raw_slope": -11.8809,
-        "r2": 0.0419,
+        "slope": -0.4392,
+        "raw_slope": -11.4557,
+        "r2": 0.0383,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2913.3,
+        "current": 2985.1,
         "high52": 3106.4,
-        "pct_from_high": -6.22
+        "pct_from_high": -3.9
       },
-      "beta": 0.471,
+      "beta": 0.479,
       "signal_color": "gray"
     },
     {
@@ -5696,17 +5696,17 @@
       "industry": "Healthcare",
       "isin": "INE935A01035",
       "slope_data": {
-        "slope": 25.2768,
-        "raw_slope": 61.0693,
-        "r2": 0.4139,
+        "slope": 27.3006,
+        "raw_slope": 64.4731,
+        "r2": 0.4234,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 3015.6,
+        "current": 2977.0,
         "high52": 3015.6,
-        "pct_from_high": 0.0
+        "pct_from_high": -1.28
       },
-      "beta": 0.787,
+      "beta": 0.778,
       "signal_color": "faded_green"
     },
     {
@@ -5716,17 +5716,17 @@
       "industry": "Healthcare",
       "isin": "INE474Q01031",
       "slope_data": {
-        "slope": -0.2709,
-        "raw_slope": -9.3832,
-        "r2": 0.0289,
+        "slope": -0.1665,
+        "raw_slope": -8.06,
+        "r2": 0.0207,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1464.1,
+        "current": 1507.2,
         "high52": 1528.5,
-        "pct_from_high": -4.21
+        "pct_from_high": -1.39
       },
-      "beta": 0.698,
+      "beta": 0.707,
       "signal_color": "gray"
     },
     {
@@ -5736,17 +5736,17 @@
       "industry": "Financial Services",
       "isin": "INE03JT01014",
       "slope_data": {
-        "slope": -0.6213,
-        "raw_slope": -9.939,
-        "r2": 0.0625,
+        "slope": -0.924,
+        "raw_slope": -11.4165,
+        "r2": 0.0809,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 239.0,
+        "current": 238.15,
         "high52": 358.3,
-        "pct_from_high": -33.3
+        "pct_from_high": -33.53
       },
-      "beta": 0.241,
+      "beta": 0.239,
       "signal_color": "gray"
     },
     {
@@ -5756,17 +5756,17 @@
       "industry": "Capital Goods",
       "isin": "INE177H01039",
       "slope_data": {
-        "slope": -26.1162,
-        "raw_slope": -44.9958,
-        "r2": 0.5804,
+        "slope": -25.8432,
+        "raw_slope": -44.8413,
+        "r2": 0.5763,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 216.63,
+        "current": 216.09,
         "high52": 304.59,
-        "pct_from_high": -28.88
+        "pct_from_high": -29.06
       },
-      "beta": 0.923,
+      "beta": 0.919,
       "signal_color": "bright_red"
     },
     {
@@ -5776,17 +5776,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE260B01028",
       "slope_data": {
-        "slope": -40.0753,
-        "raw_slope": -51.7259,
-        "r2": 0.7748,
+        "slope": -39.4589,
+        "raw_slope": -51.3587,
+        "r2": 0.7683,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1780.0,
-        "high52": 2877.09,
-        "pct_from_high": -38.13
+        "current": 1772.0,
+        "high52": 2816.03,
+        "pct_from_high": -37.07
       },
-      "beta": 1.335,
+      "beta": 1.329,
       "signal_color": "bright_red"
     },
     {
@@ -5796,17 +5796,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE850D01014",
       "slope_data": {
-        "slope": 0.0275,
-        "raw_slope": 4.6657,
-        "r2": 0.0059,
+        "slope": 0.0048,
+        "raw_slope": 2.5748,
+        "r2": 0.0019,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 589.4,
+        "current": 585.35,
         "high52": 676.05,
-        "pct_from_high": -12.82
+        "pct_from_high": -13.42
       },
-      "beta": 0.679,
+      "beta": 0.674,
       "signal_color": "gray"
     },
     {
@@ -5836,17 +5836,17 @@
       "industry": "Diversified",
       "isin": "INE233A01035",
       "slope_data": {
-        "slope": -34.4528,
-        "raw_slope": -54.5157,
-        "r2": 0.632,
+        "slope": -32.8435,
+        "raw_slope": -53.3931,
+        "r2": 0.6151,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1039.6,
+        "current": 1034.7,
         "high52": 1417.7,
-        "pct_from_high": -26.67
+        "pct_from_high": -27.02
       },
-      "beta": 1.104,
+      "beta": 1.098,
       "signal_color": "bright_red"
     },
     {
@@ -5856,18 +5856,18 @@
       "industry": "Realty",
       "isin": "INE484J01027",
       "slope_data": {
-        "slope": -10.2363,
-        "raw_slope": -40.3889,
-        "r2": 0.2534,
+        "slope": -9.2898,
+        "raw_slope": -39.1427,
+        "r2": 0.2373,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1825.6,
+        "current": 1791.0,
         "high52": 2156.0,
-        "pct_from_high": -15.32
+        "pct_from_high": -16.93
       },
-      "beta": 1.688,
-      "signal_color": "faded_red"
+      "beta": 1.675,
+      "signal_color": "gray"
     },
     {
       "name": "Gokaldas Exports Ltd.",
@@ -5896,17 +5896,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE314T01033",
       "slope_data": {
-        "slope": -11.9204,
-        "raw_slope": -30.0691,
-        "r2": 0.3964,
+        "slope": -14.0349,
+        "raw_slope": -31.701,
+        "r2": 0.4427,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 203.67,
+        "current": 202.67,
         "high52": 252.85,
-        "pct_from_high": -19.45
+        "pct_from_high": -19.85
       },
-      "beta": 0.865,
+      "beta": 0.859,
       "signal_color": "faded_red"
     },
     {
@@ -5936,17 +5936,17 @@
       "industry": "Capital Goods",
       "isin": "INE371A01025",
       "slope_data": {
-        "slope": 17.2045,
-        "raw_slope": 47.9011,
-        "r2": 0.3592,
+        "slope": 16.2453,
+        "raw_slope": 46.3607,
+        "r2": 0.3504,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 826.25,
+        "current": 818.95,
         "high52": 851.2,
-        "pct_from_high": -2.93
+        "pct_from_high": -3.79
       },
-      "beta": 1.043,
+      "beta": 1.036,
       "signal_color": "faded_green"
     },
     {
@@ -6096,17 +6096,17 @@
       "industry": "Chemicals",
       "isin": "INE113A01013",
       "slope_data": {
-        "slope": -10.0111,
-        "raw_slope": -39.4353,
-        "r2": 0.2539,
+        "slope": -12.4092,
+        "raw_slope": -42.1791,
+        "r2": 0.2942,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 443.2,
+        "current": 442.35,
         "high52": 630.3,
-        "pct_from_high": -29.68
+        "pct_from_high": -29.82
       },
-      "beta": 0.876,
+      "beta": 0.872,
       "signal_color": "faded_red"
     },
     {
@@ -6136,17 +6136,17 @@
       "industry": "Chemicals",
       "isin": "INE026A01025",
       "slope_data": {
-        "slope": -27.0273,
-        "raw_slope": -35.6728,
-        "r2": 0.7576,
+        "slope": -27.7592,
+        "raw_slope": -36.1853,
+        "r2": 0.7671,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 134.6,
+        "current": 135.33,
         "high52": 179.65,
-        "pct_from_high": -25.08
+        "pct_from_high": -24.67
       },
-      "beta": 0.981,
+      "beta": 0.98,
       "signal_color": "bright_red"
     },
     {
@@ -6207,17 +6207,17 @@
       "industry": "Capital Goods",
       "isin": "INE292B01021",
       "slope_data": {
-        "slope": 23.4875,
-        "raw_slope": 52.7396,
-        "r2": 0.4453,
+        "slope": 21.9344,
+        "raw_slope": 51.3069,
+        "r2": 0.4275,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 731.3,
+        "current": 735.55,
         "high52": 965.56,
-        "pct_from_high": -24.26
+        "pct_from_high": -23.82
       },
-      "beta": 1.127,
+      "beta": 1.126,
       "signal_color": "faded_green"
     },
     {
@@ -6267,17 +6267,17 @@
       "industry": "Financial Services",
       "isin": "INE127D01025",
       "slope_data": {
-        "slope": 0.004,
-        "raw_slope": 2.3285,
-        "r2": 0.0017,
+        "slope": 0.0185,
+        "raw_slope": 3.9019,
+        "r2": 0.0047,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2612.0,
+        "current": 2630.0,
         "high52": 2802.31,
-        "pct_from_high": -6.79
+        "pct_from_high": -6.15
       },
-      "beta": 1.402,
+      "beta": 1.399,
       "signal_color": "gray"
     },
     {
@@ -6387,17 +6387,17 @@
       "industry": "Healthcare",
       "isin": "INE075I01017",
       "slope_data": {
-        "slope": -23.4648,
-        "raw_slope": -45.071,
-        "r2": 0.5206,
+        "slope": -23.3432,
+        "raw_slope": -44.9997,
+        "r2": 0.5187,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 635.55,
+        "current": 631.85,
         "high52": 745.25,
-        "pct_from_high": -14.72
+        "pct_from_high": -15.22
       },
-      "beta": 0.562,
+      "beta": 0.559,
       "signal_color": "bright_red"
     },
     {
@@ -6427,17 +6427,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE978A01027",
       "slope_data": {
-        "slope": 1.4278,
-        "raw_slope": 18.2491,
-        "r2": 0.0782,
+        "slope": 0.8813,
+        "raw_slope": 15.1041,
+        "r2": 0.0583,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 364.55,
+        "current": 373.5,
         "high52": 479.08,
-        "pct_from_high": -23.91
+        "pct_from_high": -22.04
       },
-      "beta": 1.011,
+      "beta": 1.017,
       "signal_color": "gray"
     },
     {
@@ -6447,17 +6447,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE158A01026",
       "slope_data": {
-        "slope": -0.5546,
-        "raw_slope": -9.8307,
-        "r2": 0.0564,
+        "slope": -0.7061,
+        "raw_slope": -10.5763,
+        "r2": 0.0668,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 5413.0,
+        "current": 5415.0,
         "high52": 6138.79,
-        "pct_from_high": -11.82
+        "pct_from_high": -11.79
       },
-      "beta": 1.137,
+      "beta": 1.134,
       "signal_color": "gray"
     },
     {
@@ -6467,17 +6467,17 @@
       "industry": "Information Technology",
       "isin": "INE093A01041",
       "slope_data": {
-        "slope": -9.4593,
-        "raw_slope": -29.8692,
-        "r2": 0.3167,
+        "slope": -9.5248,
+        "raw_slope": -29.9464,
+        "r2": 0.3181,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 477.95,
+        "current": 490.65,
         "high52": 765.34,
-        "pct_from_high": -37.55
+        "pct_from_high": -35.89
       },
-      "beta": 0.547,
+      "beta": 0.557,
       "signal_color": "faded_red"
     },
     {
@@ -6667,17 +6667,17 @@
       "industry": "Financial Services",
       "isin": "INE481N01025",
       "slope_data": {
-        "slope": -30.2084,
-        "raw_slope": -42.6893,
-        "r2": 0.7076,
+        "slope": -31.5224,
+        "raw_slope": -43.8343,
+        "r2": 0.7191,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 957.5,
+        "current": 949.4,
         "high52": 1280.1,
-        "pct_from_high": -25.2
+        "pct_from_high": -25.83
       },
-      "beta": 1.047,
+      "beta": 1.041,
       "signal_color": "bright_red"
     },
     {
@@ -6707,17 +6707,17 @@
       "industry": "Capital Goods",
       "isin": "INE671A01010",
       "slope_data": {
-        "slope": -55.7572,
-        "raw_slope": -58.0751,
-        "r2": 0.9601,
+        "slope": -55.9953,
+        "raw_slope": -58.2196,
+        "r2": 0.9618,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 29105.0,
+        "current": 29190.0,
         "high52": 40105.0,
-        "pct_from_high": -27.43
+        "pct_from_high": -27.22
       },
-      "beta": 0.7,
+      "beta": 0.699,
       "signal_color": "bright_red"
     },
     {
@@ -6807,17 +6807,17 @@
       "industry": "Financial Services",
       "isin": "INE346A01027",
       "slope_data": {
-        "slope": -5.1988,
-        "raw_slope": -19.758,
-        "r2": 0.2631,
+        "slope": -5.2662,
+        "raw_slope": -19.8552,
+        "r2": 0.2652,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2857.2,
+        "current": 2864.9,
         "high52": 3486.72,
-        "pct_from_high": -18.05
+        "pct_from_high": -17.83
       },
-      "beta": 0.887,
+      "beta": 0.884,
       "signal_color": "faded_red"
     },
     {
@@ -6827,17 +6827,17 @@
       "industry": "Financial Services",
       "isin": "INE726G01019",
       "slope_data": {
-        "slope": -17.1163,
-        "raw_slope": -36.4232,
-        "r2": 0.4699,
+        "slope": -15.7736,
+        "raw_slope": -35.432,
+        "r2": 0.4452,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 473.0,
+        "current": 472.0,
         "high52": 522.35,
-        "pct_from_high": -9.45
+        "pct_from_high": -9.64
       },
-      "beta": 0.831,
+      "beta": 0.822,
       "signal_color": "faded_red"
     },
     {
@@ -6887,17 +6887,17 @@
       "industry": "Consumer Durables",
       "isin": "INE559A01017",
       "slope_data": {
-        "slope": -46.2095,
-        "raw_slope": -56.9193,
-        "r2": 0.8118,
+        "slope": -45.9103,
+        "raw_slope": -56.7898,
+        "r2": 0.8084,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1128.5,
-        "high52": 1692.4,
-        "pct_from_high": -33.32
+        "current": 1137.5,
+        "high52": 1671.5,
+        "pct_from_high": -31.95
       },
-      "beta": 0.99,
+      "beta": 0.991,
       "signal_color": "bright_red"
     },
     {
@@ -6927,18 +6927,18 @@
       "industry": "Financial Services",
       "isin": "INE489L01022",
       "slope_data": {
-        "slope": 2.7382,
-        "raw_slope": 10.9064,
-        "r2": 0.2511,
+        "slope": 2.5128,
+        "raw_slope": 10.5801,
+        "r2": 0.2375,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 347.05,
+        "current": 339.65,
         "high52": 391.85,
-        "pct_from_high": -11.43
+        "pct_from_high": -13.32
       },
-      "beta": 0.84,
-      "signal_color": "faded_green"
+      "beta": 0.829,
+      "signal_color": "gray"
     },
     {
       "name": "IIFL Finance Ltd.",
@@ -7147,17 +7147,17 @@
       "industry": "Financial Services",
       "isin": "INE922K01024",
       "slope_data": {
-        "slope": -19.8945,
-        "raw_slope": -31.199,
-        "r2": 0.6377,
+        "slope": -19.3711,
+        "raw_slope": -30.601,
+        "r2": 0.633,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 606.1,
+        "current": 610.85,
         "high52": 869.19,
-        "pct_from_high": -30.27
+        "pct_from_high": -29.72
       },
-      "beta": 0.596,
+      "beta": 0.598,
       "signal_color": "bright_red"
     },
     {
@@ -7167,17 +7167,17 @@
       "industry": "Consumer Services",
       "isin": "INE933S01016",
       "slope_data": {
-        "slope": -34.3134,
-        "raw_slope": -38.8412,
-        "r2": 0.8834,
+        "slope": -34.4951,
+        "raw_slope": -38.9602,
+        "r2": 0.8854,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1542.7,
+        "current": 1525.2,
         "high52": 2265.38,
-        "pct_from_high": -31.9
+        "pct_from_high": -32.67
       },
-      "beta": 0.429,
+      "beta": 0.423,
       "signal_color": "bright_red"
     },
     {
@@ -7247,17 +7247,17 @@
       "industry": "Metals & Mining",
       "isin": "INE919H01018",
       "slope_data": {
-        "slope": -63.8615,
-        "raw_slope": -67.731,
-        "r2": 0.9429,
+        "slope": -64.8093,
+        "raw_slope": -68.2276,
+        "r2": 0.9499,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 991.9,
+        "current": 993.7,
         "high52": 1637.59,
-        "pct_from_high": -39.43
+        "pct_from_high": -39.32
       },
-      "beta": 1.093,
+      "beta": 1.09,
       "signal_color": "bright_red"
     },
     {
@@ -7367,18 +7367,18 @@
       "industry": "Consumer Durables",
       "isin": "INE09VQ01012",
       "slope_data": {
-        "slope": -20.8613,
-        "raw_slope": -40.4321,
-        "r2": 0.516,
+        "slope": -19.766,
+        "raw_slope": -39.8693,
+        "r2": 0.4958,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1123.6,
+        "current": 1104.6,
         "high52": 1294.51,
-        "pct_from_high": -13.2
+        "pct_from_high": -14.67
       },
-      "beta": 0.966,
-      "signal_color": "bright_red"
+      "beta": 0.957,
+      "signal_color": "faded_red"
     },
     {
       "name": "Indo Count Industries Ltd.",
@@ -7407,17 +7407,17 @@
       "industry": "Oil Gas & Consumable Fuels",
       "isin": "INE203G01027",
       "slope_data": {
-        "slope": -1.8356,
-        "raw_slope": -11.5799,
-        "r2": 0.1585,
+        "slope": -1.7495,
+        "raw_slope": -11.3956,
+        "r2": 0.1535,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 147.09,
+        "current": 146.11,
         "high52": 193.61,
-        "pct_from_high": -24.03
+        "pct_from_high": -24.53
       },
-      "beta": 0.76,
+      "beta": 0.755,
       "signal_color": "gray"
     },
     {
@@ -7607,17 +7607,17 @@
       "industry": "Information Technology",
       "isin": "INE115Q01022",
       "slope_data": {
-        "slope": -19.3299,
-        "raw_slope": -29.7063,
-        "r2": 0.6507,
+        "slope": -19.7835,
+        "raw_slope": -30.1223,
+        "r2": 0.6568,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1590.7,
+        "current": 1589.8,
         "high52": 1937.8,
-        "pct_from_high": -17.91
+        "pct_from_high": -17.96
       },
-      "beta": 0.66,
+      "beta": 0.657,
       "signal_color": "bright_red"
     },
     {
@@ -7647,17 +7647,17 @@
       "industry": "Healthcare",
       "isin": "INE571A01038",
       "slope_data": {
-        "slope": 0.3379,
-        "raw_slope": 8.9958,
-        "r2": 0.0376,
+        "slope": 0.149,
+        "raw_slope": 6.7797,
+        "r2": 0.022,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1808.6,
+        "current": 1798.8,
         "high52": 2009.6,
-        "pct_from_high": -10.0
+        "pct_from_high": -10.49
       },
-      "beta": -0.057,
+      "beta": -0.059,
       "signal_color": "gray"
     },
     {
@@ -7678,17 +7678,17 @@
       "industry": "Construction Materials",
       "isin": "INE823G01014",
       "slope_data": {
-        "slope": -0.4738,
-        "raw_slope": -9.4633,
-        "r2": 0.0501,
+        "slope": -0.2755,
+        "raw_slope": -7.7868,
+        "r2": 0.0354,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 5198.0,
+        "current": 5115.0,
         "high52": 5954.84,
-        "pct_from_high": -12.71
+        "pct_from_high": -14.1
       },
-      "beta": 1.032,
+      "beta": 1.023,
       "signal_color": "gray"
     },
     {
@@ -7698,17 +7698,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE927D01051",
       "slope_data": {
-        "slope": -64.1258,
-        "raw_slope": -68.2979,
-        "r2": 0.9389,
+        "slope": -64.1591,
+        "raw_slope": -68.3175,
+        "r2": 0.9391,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 465.45,
+        "current": 471.8,
         "high52": 727.09,
-        "pct_from_high": -35.98
+        "pct_from_high": -35.11
       },
-      "beta": 1.2,
+      "beta": 1.202,
       "signal_color": "bright_red"
     },
     {
@@ -7718,17 +7718,17 @@
       "industry": "Construction Materials",
       "isin": "INE786A01032",
       "slope_data": {
-        "slope": -11.6854,
-        "raw_slope": -32.4733,
-        "r2": 0.3598,
+        "slope": -9.5804,
+        "raw_slope": -30.4124,
+        "r2": 0.315,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 530.65,
+        "current": 537.55,
         "high52": 792.66,
-        "pct_from_high": -33.05
+        "pct_from_high": -32.18
       },
-      "beta": 0.867,
+      "beta": 0.87,
       "signal_color": "faded_red"
     },
     {
@@ -7738,17 +7738,17 @@
       "industry": "Forest Materials",
       "isin": "INE789E01012",
       "slope_data": {
-        "slope": -8.7694,
-        "raw_slope": -25.0942,
-        "r2": 0.3495,
+        "slope": -8.9096,
+        "raw_slope": -25.2789,
+        "r2": 0.3525,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 357.0,
+        "current": 354.0,
         "high52": 430.6,
-        "pct_from_high": -17.09
+        "pct_from_high": -17.79
       },
-      "beta": 0.798,
+      "beta": 0.792,
       "signal_color": "faded_red"
     },
     {
@@ -7758,17 +7758,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE573A01042",
       "slope_data": {
-        "slope": -9.6118,
-        "raw_slope": -32.4175,
-        "r2": 0.2965,
+        "slope": -7.8425,
+        "raw_slope": -30.4327,
+        "r2": 0.2577,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 378.75,
+        "current": 379.35,
         "high52": 598.87,
-        "pct_from_high": -36.76
+        "pct_from_high": -36.66
       },
-      "beta": 1.506,
+      "beta": 1.503,
       "signal_color": "faded_red"
     },
     {
@@ -7798,17 +7798,17 @@
       "industry": "Construction Materials",
       "isin": "INE718I01012",
       "slope_data": {
-        "slope": -2.1513,
-        "raw_slope": -17.1466,
-        "r2": 0.1255,
+        "slope": -1.4919,
+        "raw_slope": -15.1425,
+        "r2": 0.0985,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 126.14,
+        "current": 126.29,
         "high52": 142.29,
-        "pct_from_high": -11.35
+        "pct_from_high": -11.24
       },
-      "beta": 0.948,
+      "beta": 0.945,
       "signal_color": "gray"
     },
     {
@@ -7838,17 +7838,17 @@
       "industry": "Services",
       "isin": "INE880J01026",
       "slope_data": {
-        "slope": 1.0142,
-        "raw_slope": 11.7181,
-        "r2": 0.0866,
+        "slope": 0.8721,
+        "raw_slope": 11.0603,
+        "r2": 0.0789,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 353.1,
+        "current": 345.05,
         "high52": 367.6,
-        "pct_from_high": -3.94
+        "pct_from_high": -6.13
       },
-      "beta": 1.113,
+      "beta": 1.099,
       "signal_color": "gray"
     },
     {
@@ -7878,17 +7878,17 @@
       "industry": "Metals & Mining",
       "isin": "INE091G01026",
       "slope_data": {
-        "slope": -0.0699,
-        "raw_slope": -5.5405,
-        "r2": 0.0126,
+        "slope": -0.2249,
+        "raw_slope": -8.1377,
+        "r2": 0.0276,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 60.52,
+        "current": 60.04,
         "high52": 86.18,
-        "pct_from_high": -29.77
+        "pct_from_high": -30.33
       },
-      "beta": 1.291,
+      "beta": 1.284,
       "signal_color": "gray"
     },
     {
@@ -8018,17 +8018,17 @@
       "industry": "Consumer Services",
       "isin": "INE0J5801029",
       "slope_data": {
-        "slope": -74.6588,
-        "raw_slope": -85.597,
-        "r2": 0.8722,
+        "slope": -74.2287,
+        "raw_slope": -85.4541,
+        "r2": 0.8686,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 350.5,
+        "current": 348.75,
         "high52": 766.88,
-        "pct_from_high": -54.3
+        "pct_from_high": -54.52
       },
-      "beta": 1.011,
+      "beta": 1.007,
       "signal_color": "bright_red"
     },
     {
@@ -8038,17 +8038,17 @@
       "industry": "Capital Goods",
       "isin": "INE324A01032",
       "slope_data": {
-        "slope": -9.0158,
-        "raw_slope": -35.0192,
-        "r2": 0.2575,
+        "slope": -11.2391,
+        "raw_slope": -37.4711,
+        "r2": 0.2999,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 235.2,
+        "current": 235.89,
         "high52": 317.5,
-        "pct_from_high": -25.92
+        "pct_from_high": -25.7
       },
-      "beta": 1.115,
+      "beta": 1.112,
       "signal_color": "faded_red"
     },
     {
@@ -8058,17 +8058,17 @@
       "industry": "Metals & Mining",
       "isin": "INE220G01021",
       "slope_data": {
-        "slope": -0.8944,
-        "raw_slope": -8.5941,
-        "r2": 0.1041,
+        "slope": -1.0132,
+        "raw_slope": -8.9621,
+        "r2": 0.1131,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 709.4,
+        "current": 708.85,
         "high52": 860.97,
-        "pct_from_high": -17.6
+        "pct_from_high": -17.67
       },
-      "beta": 1.009,
+      "beta": 1.005,
       "signal_color": "gray"
     },
     {
@@ -8078,15 +8078,15 @@
       "industry": "Metals & Mining",
       "isin": "INE749A01030",
       "slope_data": {
-        "slope": -0.0049,
-        "raw_slope": -1.9546,
-        "r2": 0.0025,
+        "slope": -0.0137,
+        "raw_slope": -2.726,
+        "r2": 0.005,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1098.0,
+        "current": 1110.0,
         "high52": 1286.5,
-        "pct_from_high": -14.65
+        "pct_from_high": -13.72
       },
       "beta": 1.028,
       "signal_color": "gray"
@@ -8118,18 +8118,18 @@
       "industry": "Consumer Services",
       "isin": "INE797F01020",
       "slope_data": {
-        "slope": -18.8084,
-        "raw_slope": -37.9395,
-        "r2": 0.4957,
+        "slope": -21.9649,
+        "raw_slope": -39.7784,
+        "r2": 0.5522,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 413.65,
+        "current": 410.8,
         "high52": 607.62,
-        "pct_from_high": -31.92
+        "pct_from_high": -32.39
       },
-      "beta": 1.147,
-      "signal_color": "faded_red"
+      "beta": 1.141,
+      "signal_color": "bright_red"
     },
     {
       "name": "Jubilant Ingrevia Ltd.",
@@ -8138,17 +8138,17 @@
       "industry": "Chemicals",
       "isin": "INE0BY001018",
       "slope_data": {
-        "slope": -50.9012,
-        "raw_slope": -56.8059,
-        "r2": 0.8961,
+        "slope": -49.7804,
+        "raw_slope": -56.2121,
+        "r2": 0.8856,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 605.25,
+        "current": 600.65,
         "high52": 761.24,
-        "pct_from_high": -20.49
+        "pct_from_high": -21.1
       },
-      "beta": 1.076,
+      "beta": 1.07,
       "signal_color": "bright_red"
     },
     {
@@ -8178,17 +8178,17 @@
       "industry": "Healthcare",
       "isin": "INE682M01012",
       "slope_data": {
-        "slope": -2.7514,
-        "raw_slope": -26.456,
-        "r2": 0.104,
+        "slope": -1.8238,
+        "raw_slope": -23.2993,
+        "r2": 0.0783,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 324.25,
+        "current": 314.7,
         "high52": 345.3,
-        "pct_from_high": -6.1
+        "pct_from_high": -8.86
       },
-      "beta": 0.321,
+      "beta": 0.308,
       "signal_color": "gray"
     },
     {
@@ -8218,17 +8218,17 @@
       "industry": "Consumer Services",
       "isin": "INE599M01018",
       "slope_data": {
-        "slope": -0.2228,
-        "raw_slope": -6.4995,
-        "r2": 0.0343,
+        "slope": -0.0914,
+        "raw_slope": -4.8441,
+        "r2": 0.0189,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 694.75,
+        "current": 711.35,
         "high52": 804.05,
-        "pct_from_high": -13.59
+        "pct_from_high": -11.53
       },
-      "beta": 0.858,
+      "beta": 0.865,
       "signal_color": "gray"
     },
     {
@@ -8258,17 +8258,17 @@
       "industry": "Capital Goods",
       "isin": "INE980O01024",
       "slope_data": {
-        "slope": 40.8455,
-        "raw_slope": 87.5852,
-        "r2": 0.4664,
+        "slope": 40.6003,
+        "raw_slope": 87.1776,
+        "r2": 0.4657,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1119.3,
-        "high52": 1132.7,
-        "pct_from_high": -1.18
+        "current": 1183.5,
+        "high52": 1183.5,
+        "pct_from_high": 0.0
       },
-      "beta": 1.457,
+      "beta": 1.473,
       "signal_color": "faded_green"
     },
     {
@@ -8278,17 +8278,17 @@
       "industry": "Textiles",
       "isin": "INE930H01031",
       "slope_data": {
-        "slope": 5.9145,
-        "raw_slope": 24.7426,
-        "r2": 0.239,
+        "slope": 6.1166,
+        "raw_slope": 25.1527,
+        "r2": 0.2432,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1211.0,
+        "current": 1212.2,
         "high52": 1217.3,
-        "pct_from_high": -0.52
+        "pct_from_high": -0.42
       },
-      "beta": 0.655,
+      "beta": 0.653,
       "signal_color": "gray"
     },
     {
@@ -8318,17 +8318,17 @@
       "industry": "Construction",
       "isin": "INE634I01029",
       "slope_data": {
-        "slope": -43.5425,
-        "raw_slope": -55.7742,
-        "r2": 0.7807,
+        "slope": -44.8261,
+        "raw_slope": -56.4359,
+        "r2": 0.7943,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 101.53,
+        "current": 100.42,
         "high52": 178.57,
-        "pct_from_high": -43.14
+        "pct_from_high": -43.77
       },
-      "beta": 1.043,
+      "beta": 1.036,
       "signal_color": "bright_red"
     },
     {
@@ -8338,17 +8338,17 @@
       "industry": "Power",
       "isin": "INE542W01025",
       "slope_data": {
-        "slope": -6.0537,
-        "raw_slope": -31.5467,
-        "r2": 0.1919,
+        "slope": -4.9422,
+        "raw_slope": -29.2149,
+        "r2": 0.1692,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 314.7,
+        "current": 311.85,
         "high52": 501.83,
-        "pct_from_high": -37.29
+        "pct_from_high": -37.86
       },
-      "beta": 1.119,
+      "beta": 1.113,
       "signal_color": "gray"
     },
     {
@@ -8378,17 +8378,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE001B01026",
       "slope_data": {
-        "slope": 2.5607,
-        "raw_slope": 23.5191,
-        "r2": 0.1089,
+        "slope": 2.1267,
+        "raw_slope": 21.7368,
+        "r2": 0.0978,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 414.45,
+        "current": 413.4,
         "high52": 442.31,
-        "pct_from_high": -6.3
+        "pct_from_high": -6.54
       },
-      "beta": 1.258,
+      "beta": 1.253,
       "signal_color": "gray"
     },
     {
@@ -8438,17 +8438,17 @@
       "industry": "Consumer Durables",
       "isin": "INE217B01036",
       "slope_data": {
-        "slope": -0.0252,
-        "raw_slope": -2.522,
-        "r2": 0.01,
+        "slope": -0.0174,
+        "raw_slope": -2.2317,
+        "r2": 0.0078,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1207.2,
+        "current": 1203.0,
         "high52": 1249.1,
-        "pct_from_high": -3.35
+        "pct_from_high": -3.69
       },
-      "beta": 0.817,
+      "beta": 0.813,
       "signal_color": "gray"
     },
     {
@@ -8458,17 +8458,17 @@
       "industry": "Construction",
       "isin": "INE220B01022",
       "slope_data": {
-        "slope": -0.0536,
-        "raw_slope": -3.8503,
-        "r2": 0.0139,
+        "slope": -0.1301,
+        "raw_slope": -5.1255,
+        "r2": 0.0254,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1313.3,
+        "current": 1327.5,
         "high52": 1458.4,
-        "pct_from_high": -9.95
+        "pct_from_high": -8.98
       },
-      "beta": 0.809,
+      "beta": 0.811,
       "signal_color": "gray"
     },
     {
@@ -8498,17 +8498,17 @@
       "industry": "Consumer Durables",
       "isin": "INE531A01024",
       "slope_data": {
-        "slope": -2.3054,
-        "raw_slope": -17.2536,
-        "r2": 0.1336,
+        "slope": -1.9474,
+        "raw_slope": -16.2988,
+        "r2": 0.1195,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 189.03,
+        "current": 193.03,
         "high52": 239.37,
-        "pct_from_high": -21.03
+        "pct_from_high": -19.36
       },
-      "beta": 0.97,
+      "beta": 0.975,
       "signal_color": "gray"
     },
     {
@@ -8558,18 +8558,18 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE455I01029",
       "slope_data": {
-        "slope": -16.4355,
-        "raw_slope": -31.2202,
-        "r2": 0.5264,
+        "slope": -14.3515,
+        "raw_slope": -29.431,
+        "r2": 0.4876,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 725.25,
+        "current": 735.0,
         "high52": 996.47,
-        "pct_from_high": -27.22
+        "pct_from_high": -26.24
       },
-      "beta": 0.645,
-      "signal_color": "bright_red"
+      "beta": 0.648,
+      "signal_color": "faded_red"
     },
     {
       "name": "Kaynes Technology India Ltd.",
@@ -8578,17 +8578,17 @@
       "industry": "Capital Goods",
       "isin": "INE918Z01012",
       "slope_data": {
-        "slope": -40.3172,
-        "raw_slope": -56.9503,
-        "r2": 0.7079,
+        "slope": -45.1823,
+        "raw_slope": -59.1465,
+        "r2": 0.7639,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2747.0,
-        "high52": 5573.5,
-        "pct_from_high": -50.71
+        "current": 2723.0,
+        "high52": 5490.0,
+        "pct_from_high": -50.4
       },
-      "beta": 1.248,
+      "beta": 1.242,
       "signal_color": "bright_red"
     },
     {
@@ -8618,17 +8618,17 @@
       "industry": "Financial Services",
       "isin": "INE138Y01010",
       "slope_data": {
-        "slope": -0.3157,
-        "raw_slope": -8.6996,
-        "r2": 0.0363,
+        "slope": -0.1613,
+        "raw_slope": -7.0212,
+        "r2": 0.023,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 982.0,
+        "current": 972.0,
         "high52": 1087.08,
-        "pct_from_high": -9.67
+        "pct_from_high": -10.59
       },
-      "beta": 1.196,
+      "beta": 1.188,
       "signal_color": "gray"
     },
     {
@@ -8638,17 +8638,17 @@
       "industry": "Capital Goods",
       "isin": "INE732A01036",
       "slope_data": {
-        "slope": -41.3153,
-        "raw_slope": -48.4121,
-        "r2": 0.8534,
+        "slope": -42.3034,
+        "raw_slope": -48.8961,
+        "r2": 0.8652,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1581.3,
+        "current": 1589.2,
         "high52": 2065.44,
-        "pct_from_high": -23.44
+        "pct_from_high": -23.06
       },
-      "beta": 0.996,
+      "beta": 0.995,
       "signal_color": "bright_red"
     },
     {
@@ -8678,17 +8678,17 @@
       "industry": "Capital Goods",
       "isin": "INE811A01020",
       "slope_data": {
-        "slope": -33.8953,
-        "raw_slope": -52.3547,
-        "r2": 0.6474,
+        "slope": -32.9044,
+        "raw_slope": -51.8291,
+        "r2": 0.6349,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 655.3,
+        "current": 647.0,
         "high52": 1040.98,
-        "pct_from_high": -37.05
+        "pct_from_high": -37.85
       },
-      "beta": 0.791,
+      "beta": 0.783,
       "signal_color": "bright_red"
     },
     {
@@ -8738,17 +8738,17 @@
       "industry": "Healthcare",
       "isin": "INE967H01025",
       "slope_data": {
-        "slope": -5.2447,
-        "raw_slope": -23.0402,
-        "r2": 0.2276,
+        "slope": -4.6285,
+        "raw_slope": -22.1052,
+        "r2": 0.2094,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 769.8,
+        "current": 762.9,
         "high52": 850.65,
-        "pct_from_high": -9.5
+        "pct_from_high": -10.32
       },
-      "beta": 0.669,
+      "beta": 0.663,
       "signal_color": "gray"
     },
     {
@@ -8778,17 +8778,17 @@
       "industry": "Information Technology",
       "isin": "INE010V01017",
       "slope_data": {
-        "slope": 44.1416,
-        "raw_slope": 97.02,
-        "r2": 0.455,
+        "slope": 48.5722,
+        "raw_slope": 102.4886,
+        "r2": 0.4739,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 4336.3,
+        "current": 4503.9,
         "high52": 4620.82,
-        "pct_from_high": -6.16
+        "pct_from_high": -2.53
       },
-      "beta": 0.817,
+      "beta": 0.828,
       "signal_color": "faded_green"
     },
     {
@@ -8798,17 +8798,17 @@
       "industry": "Consumer Durables",
       "isin": "INE324D01010",
       "slope_data": {
-        "slope": 23.3249,
-        "raw_slope": 38.9621,
-        "r2": 0.5987,
+        "slope": 21.7966,
+        "raw_slope": 37.3454,
+        "r2": 0.5836,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1755.8,
+        "current": 1733.2,
         "high52": 1818.4,
-        "pct_from_high": -3.44
+        "pct_from_high": -4.69
       },
-      "beta": 0.708,
+      "beta": 0.701,
       "signal_color": "bright_green"
     },
     {
@@ -8838,17 +8838,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE818H01020",
       "slope_data": {
-        "slope": -0.1618,
-        "raw_slope": -6.6534,
-        "r2": 0.0243,
+        "slope": -0.4089,
+        "raw_slope": -8.8187,
+        "r2": 0.0464,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 405.3,
+        "current": 408.7,
         "high52": 457.91,
-        "pct_from_high": -11.49
+        "pct_from_high": -10.75
       },
-      "beta": 1.292,
+      "beta": 1.291,
       "signal_color": "gray"
     },
     {
@@ -8898,17 +8898,17 @@
       "industry": "Information Technology",
       "isin": "INE0I7C01011",
       "slope_data": {
-        "slope": -73.6196,
-        "raw_slope": -76.0136,
-        "r2": 0.9685,
+        "slope": -73.1407,
+        "raw_slope": -75.7087,
+        "r2": 0.9661,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 193.34,
+        "current": 199.96,
         "high52": 502.1,
-        "pct_from_high": -61.49
+        "pct_from_high": -60.18
       },
-      "beta": 0.996,
+      "beta": 1.008,
       "signal_color": "bright_red"
     },
     {
@@ -8958,17 +8958,17 @@
       "industry": "Consumer Services",
       "isin": "INE0HV901016",
       "slope_data": {
-        "slope": -10.7103,
-        "raw_slope": -37.4064,
-        "r2": 0.2863,
+        "slope": -9.4373,
+        "raw_slope": -35.651,
+        "r2": 0.2647,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 156.73,
-        "high52": 275.2,
-        "pct_from_high": -43.05
+        "current": 158.96,
+        "high52": 266.9,
+        "pct_from_high": -40.44
       },
-      "beta": 1.439,
+      "beta": 1.441,
       "signal_color": "faded_red"
     },
     {
@@ -9018,17 +9018,17 @@
       "industry": "Consumer Services",
       "isin": "INE956O01016",
       "slope_data": {
-        "slope": 55.7167,
-        "raw_slope": 84.4507,
-        "r2": 0.6598,
+        "slope": 53.5145,
+        "raw_slope": 82.1449,
+        "r2": 0.6515,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 720.0,
+        "current": 719.6,
         "high52": 744.35,
-        "pct_from_high": -3.27
+        "pct_from_high": -3.33
       },
-      "beta": 0.607,
+      "beta": 0.603,
       "signal_color": "bright_green"
     },
     {
@@ -9058,17 +9058,17 @@
       "industry": "Chemicals",
       "isin": "INE473A01011",
       "slope_data": {
-        "slope": -0.477,
-        "raw_slope": -11.5954,
-        "r2": 0.0411,
+        "slope": -0.3408,
+        "raw_slope": -10.3927,
+        "r2": 0.0328,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 6588.5,
+        "current": 6573.5,
         "high52": 7834.21,
-        "pct_from_high": -15.9
+        "pct_from_high": -16.09
       },
-      "beta": 0.66,
+      "beta": 0.656,
       "signal_color": "gray"
     },
     {
@@ -9078,17 +9078,17 @@
       "industry": "Capital Goods",
       "isin": "INE093R01011",
       "slope_data": {
-        "slope": -2.4581,
-        "raw_slope": -19.8892,
-        "r2": 0.1236,
+        "slope": -2.6771,
+        "raw_slope": -20.4933,
+        "r2": 0.1306,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 83.47,
+        "current": 81.57,
         "high52": 102.2,
-        "pct_from_high": -18.33
+        "pct_from_high": -20.19
       },
-      "beta": 1.543,
+      "beta": 1.528,
       "signal_color": "gray"
     },
     {
@@ -9118,17 +9118,17 @@
       "industry": "Metals & Mining",
       "isin": "INE281B01032",
       "slope_data": {
-        "slope": -28.5544,
-        "raw_slope": -42.6,
-        "r2": 0.6703,
+        "slope": -29.1886,
+        "raw_slope": -43.4477,
+        "r2": 0.6718,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1513.7,
+        "current": 1512.8,
         "high52": 2101.2,
-        "pct_from_high": -27.96
+        "pct_from_high": -28.0
       },
-      "beta": 1.017,
+      "beta": 1.013,
       "signal_color": "bright_red"
     },
     {
@@ -9178,15 +9178,15 @@
       "industry": "Healthcare",
       "isin": "INE326A01037",
       "slope_data": {
-        "slope": -25.9557,
-        "raw_slope": -39.8153,
-        "r2": 0.6519,
+        "slope": -23.656,
+        "raw_slope": -38.2463,
+        "r2": 0.6185,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2087.0,
+        "current": 2100.1,
         "high52": 2514.8,
-        "pct_from_high": -17.01
+        "pct_from_high": -16.49
       },
       "beta": 0.515,
       "signal_color": "bright_red"
@@ -9238,17 +9238,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE883A01011",
       "slope_data": {
-        "slope": -5.1101,
-        "raw_slope": -18.783,
-        "r2": 0.2721,
+        "slope": -4.5358,
+        "raw_slope": -18.0565,
+        "r2": 0.2512,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 128795.0,
+        "current": 128815.0,
         "high52": 154229.12,
-        "pct_from_high": -16.49
+        "pct_from_high": -16.48
       },
-      "beta": 0.799,
+      "beta": 0.796,
       "signal_color": "faded_red"
     },
     {
@@ -9258,17 +9258,17 @@
       "industry": "Services",
       "isin": "INE255X01014",
       "slope_data": {
-        "slope": -0.0002,
-        "raw_slope": -1.1831,
-        "r2": 0.0002,
+        "slope": -0.0051,
+        "raw_slope": -3.5092,
+        "r2": 0.0015,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 646.2,
+        "current": 642.9,
         "high52": 783.35,
-        "pct_from_high": -17.51
+        "pct_from_high": -17.93
       },
-      "beta": 1.029,
+      "beta": 1.023,
       "signal_color": "gray"
     },
     {
@@ -9318,17 +9318,17 @@
       "industry": "Financial Services",
       "isin": "INE288A01013",
       "slope_data": {
-        "slope": -12.3837,
-        "raw_slope": -26.7482,
-        "r2": 0.463,
+        "slope": -12.2943,
+        "raw_slope": -26.6875,
+        "r2": 0.4607,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 12715.0,
+        "current": 12632.0,
         "high52": 14463.21,
-        "pct_from_high": -12.09
+        "pct_from_high": -12.66
       },
-      "beta": 1.038,
+      "beta": 1.032,
       "signal_color": "faded_red"
     },
     {
@@ -9338,17 +9338,17 @@
       "industry": "Capital Goods",
       "isin": "INE271B01025",
       "slope_data": {
-        "slope": -13.0854,
-        "raw_slope": -47.4643,
-        "r2": 0.2757,
+        "slope": -15.3656,
+        "raw_slope": -49.8286,
+        "r2": 0.3084,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 479.65,
+        "current": 486.8,
         "high52": 737.65,
-        "pct_from_high": -34.98
+        "pct_from_high": -34.01
       },
-      "beta": 0.585,
+      "beta": 0.59,
       "signal_color": "faded_red"
     },
     {
@@ -9358,17 +9358,17 @@
       "industry": "Financial Services",
       "isin": "INE774D01024",
       "slope_data": {
-        "slope": -62.6652,
-        "raw_slope": -71.7194,
-        "r2": 0.8738,
+        "slope": -63.7427,
+        "raw_slope": -72.1399,
+        "r2": 0.8836,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 275.2,
+        "current": 276.8,
         "high52": 412.3,
-        "pct_from_high": -33.25
+        "pct_from_high": -32.86
       },
-      "beta": 1.441,
+      "beta": 1.438,
       "signal_color": "bright_red"
     },
     {
@@ -9438,9 +9438,9 @@
       "industry": "Healthcare",
       "isin": "INE634S01028",
       "slope_data": {
-        "slope": 6.9351,
-        "raw_slope": 29.3089,
-        "r2": 0.2366,
+        "slope": 9.1632,
+        "raw_slope": 32.911,
+        "r2": 0.2784,
         "above_threshold": true
       },
       "high52_data": {
@@ -9448,8 +9448,8 @@
         "high52": 2750.0,
         "pct_from_high": 0.0
       },
-      "beta": 0.6,
-      "signal_color": "gray"
+      "beta": 0.598,
+      "signal_color": "faded_green"
     },
     {
       "name": "Manorama Industries Ltd.",
@@ -9458,17 +9458,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE00VM01036",
       "slope_data": {
-        "slope": 4.7021,
-        "raw_slope": 30.5859,
-        "r2": 0.1537,
+        "slope": 3.5817,
+        "raw_slope": 27.4223,
+        "r2": 0.1306,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1802.0,
+        "current": 1831.0,
         "high52": 2132.08,
-        "pct_from_high": -15.48
+        "pct_from_high": -14.12
       },
-      "beta": 1.342,
+      "beta": 1.343,
       "signal_color": "gray"
     },
     {
@@ -9538,17 +9538,17 @@
       "industry": "Information Technology",
       "isin": "INE759A01021",
       "slope_data": {
-        "slope": -31.2519,
-        "raw_slope": -48.7775,
-        "r2": 0.6407,
+        "slope": -31.6342,
+        "raw_slope": -48.9822,
+        "r2": 0.6458,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1450.8,
+        "current": 1517.0,
         "high52": 2196.39,
-        "pct_from_high": -33.95
+        "pct_from_high": -30.93
       },
-      "beta": 1.038,
+      "beta": 1.053,
       "signal_color": "bright_red"
     },
     {
@@ -9558,17 +9558,17 @@
       "industry": "Financial Services",
       "isin": "INE180A01020",
       "slope_data": {
-        "slope": -17.7943,
-        "raw_slope": -41.6456,
-        "r2": 0.4273,
+        "slope": -17.2593,
+        "raw_slope": -41.2431,
+        "r2": 0.4185,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1407.9,
+        "current": 1387.0,
         "high52": 1870.0,
-        "pct_from_high": -24.71
+        "pct_from_high": -25.83
       },
-      "beta": 1.048,
+      "beta": 1.039,
       "signal_color": "faded_red"
     },
     {
@@ -9578,17 +9578,17 @@
       "industry": "Healthcare",
       "isin": "INE027H01010",
       "slope_data": {
-        "slope": -3.1801,
-        "raw_slope": -25.8673,
-        "r2": 0.1229,
+        "slope": -2.0771,
+        "raw_slope": -22.6873,
+        "r2": 0.0916,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1087.8,
+        "current": 1088.7,
         "high52": 1160.74,
-        "pct_from_high": -6.28
+        "pct_from_high": -6.21
       },
-      "beta": 0.64,
+      "beta": 0.639,
       "signal_color": "gray"
     },
     {
@@ -9618,17 +9618,17 @@
       "industry": "Consumer Services",
       "isin": "INE804L01022",
       "slope_data": {
-        "slope": -32.6105,
-        "raw_slope": -38.7722,
-        "r2": 0.8411,
+        "slope": -31.9887,
+        "raw_slope": -38.2464,
+        "r2": 0.8364,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 603.8,
+        "current": 602.35,
         "high52": 953.9,
-        "pct_from_high": -36.7
+        "pct_from_high": -36.85
       },
-      "beta": 0.473,
+      "beta": 0.471,
       "signal_color": "bright_red"
     },
     {
@@ -9678,17 +9678,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE842C01021",
       "slope_data": {
-        "slope": -0.488,
-        "raw_slope": -10.596,
-        "r2": 0.0461,
+        "slope": -0.4537,
+        "raw_slope": -10.353,
+        "r2": 0.0438,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 707.3,
+        "current": 699.35,
         "high52": 753.2,
-        "pct_from_high": -6.09
+        "pct_from_high": -7.15
       },
-      "beta": 1.03,
+      "beta": 1.022,
       "signal_color": "gray"
     },
     {
@@ -9758,17 +9758,17 @@
       "industry": "Information Technology",
       "isin": "INE356A01018",
       "slope_data": {
-        "slope": 0.115,
-        "raw_slope": 5.7368,
-        "r2": 0.0201,
+        "slope": 0.1077,
+        "raw_slope": 5.6042,
+        "r2": 0.0192,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2368.0,
+        "current": 2480.0,
         "high52": 2876.48,
-        "pct_from_high": -17.68
+        "pct_from_high": -13.78
       },
-      "beta": 0.753,
+      "beta": 0.769,
       "signal_color": "gray"
     },
     {
@@ -9778,17 +9778,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE495P01020",
       "slope_data": {
-        "slope": -4.8314,
-        "raw_slope": -27.3074,
-        "r2": 0.1769,
+        "slope": -4.5267,
+        "raw_slope": -26.8347,
+        "r2": 0.1687,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 223.52,
+        "current": 234.74,
         "high52": 269.69,
-        "pct_from_high": -17.12
+        "pct_from_high": -12.96
       },
-      "beta": 1.186,
+      "beta": 1.202,
       "signal_color": "gray"
     },
     {
@@ -9838,15 +9838,15 @@
       "industry": "Healthcare",
       "isin": "INE987B01026",
       "slope_data": {
-        "slope": -24.3039,
-        "raw_slope": -35.0345,
-        "r2": 0.6937,
+        "slope": -22.9133,
+        "raw_slope": -34.0441,
+        "r2": 0.673,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 810.55,
+        "current": 813.35,
         "high52": 1202.14,
-        "pct_from_high": -32.57
+        "pct_from_high": -32.34
       },
       "beta": 0.717,
       "signal_color": "bright_red"
@@ -9898,17 +9898,17 @@
       "industry": "Chemicals",
       "isin": "INE136S01016",
       "slope_data": {
-        "slope": 97.08,
-        "raw_slope": 141.9641,
-        "r2": 0.6838,
+        "slope": 101.1847,
+        "raw_slope": 146.8108,
+        "r2": 0.6892,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2910.9,
-        "high52": 2996.9,
-        "pct_from_high": -2.87
+        "current": 3025.0,
+        "high52": 3025.0,
+        "pct_from_high": 0.0
       },
-      "beta": 0.888,
+      "beta": 0.9,
       "signal_color": "bright_green"
     },
     {
@@ -9998,17 +9998,17 @@
       "industry": "Metals & Mining",
       "isin": "INE0NNS01018",
       "slope_data": {
-        "slope": -19.0509,
-        "raw_slope": -34.9369,
-        "r2": 0.5453,
+        "slope": -20.3356,
+        "raw_slope": -35.894,
+        "r2": 0.5665,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 37.7,
+        "current": 37.29,
         "high52": 52.55,
-        "pct_from_high": -28.26
+        "pct_from_high": -29.04
       },
-      "beta": 1.052,
+      "beta": 1.044,
       "signal_color": "bright_red"
     },
     {
@@ -10058,17 +10058,17 @@
       "industry": "Healthcare",
       "isin": "INE410P01011",
       "slope_data": {
-        "slope": -0.0738,
-        "raw_slope": -5.8633,
-        "r2": 0.0126,
+        "slope": -0.0054,
+        "raw_slope": -2.4775,
+        "r2": 0.0022,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2033.1,
+        "current": 2029.8,
         "high52": 2080.3,
-        "pct_from_high": -2.27
+        "pct_from_high": -2.43
       },
-      "beta": 0.727,
+      "beta": 0.724,
       "signal_color": "gray"
     },
     {
@@ -10098,17 +10098,17 @@
       "industry": "Chemicals",
       "isin": "INE870D01012",
       "slope_data": {
-        "slope": -22.75,
-        "raw_slope": -36.5104,
-        "r2": 0.6231,
+        "slope": -22.4984,
+        "raw_slope": -36.3466,
+        "r2": 0.619,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 62.98,
+        "current": 62.76,
         "high52": 90.29,
-        "pct_from_high": -30.24
+        "pct_from_high": -30.49
       },
-      "beta": 1.211,
+      "beta": 1.206,
       "signal_color": "bright_red"
     },
     {
@@ -10118,17 +10118,17 @@
       "industry": "Power",
       "isin": "INE725A01030",
       "slope_data": {
-        "slope": -5.4906,
-        "raw_slope": -19.1863,
-        "r2": 0.2862,
+        "slope": -5.5261,
+        "raw_slope": -19.2295,
+        "r2": 0.2874,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 542.25,
+        "current": 535.7,
         "high52": 723.64,
-        "pct_from_high": -25.07
+        "pct_from_high": -25.97
       },
-      "beta": 1.158,
+      "beta": 1.149,
       "signal_color": "faded_red"
     },
     {
@@ -10138,17 +10138,17 @@
       "industry": "Chemicals",
       "isin": "INE048G01026",
       "slope_data": {
-        "slope": 55.0011,
-        "raw_slope": 96.7693,
-        "r2": 0.5684,
+        "slope": 58.3802,
+        "raw_slope": 101.5582,
+        "r2": 0.5748,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 10699.0,
-        "high52": 10910.0,
-        "pct_from_high": -1.93
+        "current": 11049.0,
+        "high52": 11049.0,
+        "pct_from_high": 0.0
       },
-      "beta": 0.648,
+      "beta": 0.658,
       "signal_color": "bright_green"
     },
     {
@@ -10178,17 +10178,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE239A01024",
       "slope_data": {
-        "slope": -31.9778,
-        "raw_slope": -45.6868,
-        "r2": 0.6999,
+        "slope": -31.4311,
+        "raw_slope": -45.4141,
+        "r2": 0.6921,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1294.2,
+        "current": 1310.0,
         "high52": 1540.0,
-        "pct_from_high": -15.96
+        "pct_from_high": -14.94
       },
-      "beta": 0.56,
+      "beta": 0.563,
       "signal_color": "bright_red"
     },
     {
@@ -10198,17 +10198,17 @@
       "industry": "Information Technology",
       "isin": "INE0NT901020",
       "slope_data": {
-        "slope": -21.2885,
-        "raw_slope": -45.7826,
-        "r2": 0.465,
+        "slope": -23.4302,
+        "raw_slope": -46.9618,
+        "r2": 0.4989,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 4404.5,
+        "current": 4355.2,
         "high52": 5601.0,
-        "pct_from_high": -21.36
+        "pct_from_high": -22.24
       },
-      "beta": 0.76,
+      "beta": 0.753,
       "signal_color": "faded_red"
     },
     {
@@ -10238,17 +10238,17 @@
       "industry": "Healthcare",
       "isin": "INE794A01010",
       "slope_data": {
-        "slope": -1.9798,
-        "raw_slope": -19.6237,
-        "r2": 0.1009,
+        "slope": -2.4578,
+        "raw_slope": -20.7981,
+        "r2": 0.1182,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 21850.0,
+        "current": 22220.0,
         "high52": 23995.0,
-        "pct_from_high": -8.94
+        "pct_from_high": -7.4
       },
-      "beta": 0.757,
+      "beta": 0.761,
       "signal_color": "gray"
     },
     {
@@ -10318,17 +10318,17 @@
       "industry": "Financial Services",
       "isin": "INE531F01023",
       "slope_data": {
-        "slope": 2.3517,
-        "raw_slope": 16.4224,
-        "r2": 0.1432,
+        "slope": 3.5426,
+        "raw_slope": 18.6795,
+        "r2": 0.1897,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1822.6,
+        "current": 1799.0,
         "high52": 1980.1,
-        "pct_from_high": -7.95
+        "pct_from_high": -9.15
       },
-      "beta": 1.0,
+      "beta": 0.991,
       "signal_color": "gray"
     },
     {
@@ -10338,17 +10338,17 @@
       "industry": "Construction Materials",
       "isin": "INE118D01016",
       "slope_data": {
-        "slope": 1.5247,
-        "raw_slope": 13.2973,
-        "r2": 0.1147,
+        "slope": 2.1355,
+        "raw_slope": 14.9318,
+        "r2": 0.143,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 361.1,
+        "current": 348.95,
         "high52": 377.25,
-        "pct_from_high": -4.28
+        "pct_from_high": -7.5
       },
-      "beta": 1.029,
+      "beta": 1.01,
       "signal_color": "gray"
     },
     {
@@ -10358,17 +10358,17 @@
       "industry": "Realty",
       "isin": "INE093I01010",
       "slope_data": {
-        "slope": -0.2759,
-        "raw_slope": -8.4612,
-        "r2": 0.0326,
+        "slope": -0.1487,
+        "raw_slope": -6.9592,
+        "r2": 0.0214,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1934.0,
+        "current": 1910.0,
         "high52": 1985.9,
-        "pct_from_high": -2.61
+        "pct_from_high": -3.82
       },
-      "beta": 1.135,
+      "beta": 1.125,
       "signal_color": "gray"
     },
     {
@@ -10398,17 +10398,17 @@
       "industry": "Oil Gas & Consumable Fuels",
       "isin": "INE274J01014",
       "slope_data": {
-        "slope": -4.7303,
-        "raw_slope": -17.8589,
-        "r2": 0.2649,
+        "slope": -5.8243,
+        "raw_slope": -19.0545,
+        "r2": 0.3057,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 425.7,
+        "current": 433.65,
         "high52": 508.97,
-        "pct_from_high": -16.36
+        "pct_from_high": -14.8
       },
-      "beta": -0.14,
+      "beta": -0.132,
       "signal_color": "faded_red"
     },
     {
@@ -10478,17 +10478,17 @@
       "industry": "Healthcare",
       "isin": "INE013P01021",
       "slope_data": {
-        "slope": -0.6179,
-        "raw_slope": -10.5228,
-        "r2": 0.0587,
+        "slope": -0.5768,
+        "raw_slope": -10.2485,
+        "r2": 0.0563,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1447.9,
+        "current": 1436.7,
         "high52": 1867.4,
-        "pct_from_high": -22.46
+        "pct_from_high": -23.06
       },
-      "beta": -0.107,
+      "beta": -0.109,
       "signal_color": "gray"
     },
     {
@@ -10558,17 +10558,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE16NZ01023",
       "slope_data": {
-        "slope": -5.518,
-        "raw_slope": -18.4243,
-        "r2": 0.2995,
+        "slope": -5.9287,
+        "raw_slope": -18.9689,
+        "r2": 0.3125,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 528.8,
-        "high52": 657.7,
-        "pct_from_high": -19.6
+        "current": 523.9,
+        "high52": 650.2,
+        "pct_from_high": -19.42
       },
-      "beta": 0.538,
+      "beta": 0.533,
       "signal_color": "faded_red"
     },
     {
@@ -10578,17 +10578,17 @@
       "industry": "Capital Goods",
       "isin": "INE0BYP01024",
       "slope_data": {
-        "slope": -67.4496,
-        "raw_slope": -74.3931,
-        "r2": 0.9067,
+        "slope": -66.0193,
+        "raw_slope": -73.5887,
+        "r2": 0.8971,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 219.22,
+        "current": 231.59,
         "high52": 566.6,
-        "pct_from_high": -61.31
+        "pct_from_high": -59.13
       },
-      "beta": 1.433,
+      "beta": 1.451,
       "signal_color": "bright_red"
     },
     {
@@ -10598,17 +10598,17 @@
       "industry": "Consumer Durables",
       "isin": "INE953R01016",
       "slope_data": {
-        "slope": -15.6987,
-        "raw_slope": -28.3021,
-        "r2": 0.5547,
+        "slope": -14.5924,
+        "raw_slope": -26.8998,
+        "r2": 0.5425,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 568.7,
+        "current": 580.6,
         "high52": 727.9,
-        "pct_from_high": -21.87
+        "pct_from_high": -20.24
       },
-      "beta": 0.803,
+      "beta": 0.808,
       "signal_color": "bright_red"
     },
     {
@@ -10738,17 +10738,17 @@
       "industry": "Construction",
       "isin": "INE195J01029",
       "slope_data": {
-        "slope": -75.1682,
-        "raw_slope": -87.9375,
-        "r2": 0.8548,
+        "slope": -74.7962,
+        "raw_slope": -87.7209,
+        "r2": 0.8527,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 114.88,
+        "current": 113.63,
         "high52": 257.82,
-        "pct_from_high": -55.44
+        "pct_from_high": -55.93
       },
-      "beta": 1.148,
+      "beta": 1.141,
       "signal_color": "bright_red"
     },
     {
@@ -10798,17 +10798,17 @@
       "industry": "Media Entertainment & Publication",
       "isin": "INE191H01014",
       "slope_data": {
-        "slope": 217.8325,
-        "raw_slope": 242.6733,
-        "r2": 0.8976,
+        "slope": 221.1149,
+        "raw_slope": 245.7543,
+        "r2": 0.8997,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1681.0,
+        "current": 1695.6,
         "high52": 1714.4,
-        "pct_from_high": -1.95
+        "pct_from_high": -1.1
       },
-      "beta": 0.659,
+      "beta": 0.66,
       "signal_color": "bright_green"
     },
     {
@@ -10918,17 +10918,17 @@
       "industry": "Textiles",
       "isin": "INE940H01022",
       "slope_data": {
-        "slope": 90.1827,
-        "raw_slope": 125.1655,
-        "r2": 0.7205,
+        "slope": 90.4132,
+        "raw_slope": 125.5187,
+        "r2": 0.7203,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1509.4,
-        "high52": 1544.6,
-        "pct_from_high": -2.28
+        "current": 1545.0,
+        "high52": 1545.0,
+        "pct_from_high": 0.0
       },
-      "beta": 1.039,
+      "beta": 1.045,
       "signal_color": "bright_green"
     },
     {
@@ -10958,17 +10958,17 @@
       "industry": "Oil Gas & Consumable Fuels",
       "isin": "INE347G01014",
       "slope_data": {
-        "slope": 47.8459,
-        "raw_slope": 70.7113,
-        "r2": 0.6766,
+        "slope": 49.3879,
+        "raw_slope": 72.4889,
+        "r2": 0.6813,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 345.0,
+        "current": 336.9,
         "high52": 345.0,
-        "pct_from_high": 0.0
+        "pct_from_high": -2.35
       },
-      "beta": 1.23,
+      "beta": 1.216,
       "signal_color": "bright_green"
     },
     {
@@ -10978,17 +10978,17 @@
       "industry": "Healthcare",
       "isin": "INE182A01018",
       "slope_data": {
-        "slope": -48.1729,
-        "raw_slope": -60.7075,
-        "r2": 0.7935,
+        "slope": -47.7804,
+        "raw_slope": -60.5182,
+        "r2": 0.7895,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 3735.0,
+        "current": 3787.6,
         "high52": 5114.82,
-        "pct_from_high": -26.98
+        "pct_from_high": -25.95
       },
-      "beta": 0.582,
+      "beta": 0.586,
       "signal_color": "bright_red"
     },
     {
@@ -11018,17 +11018,17 @@
       "industry": "Consumer Services",
       "isin": "INE0LP301011",
       "slope_data": {
-        "slope": 11.1023,
-        "raw_slope": 33.0859,
-        "r2": 0.3356,
+        "slope": 11.5323,
+        "raw_slope": 33.6984,
+        "r2": 0.3422,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 139.08,
+        "current": 138.29,
         "high52": 151.38,
-        "pct_from_high": -8.13
+        "pct_from_high": -8.65
       },
-      "beta": 0.715,
+      "beta": 0.711,
       "signal_color": "faded_green"
     },
     {
@@ -11078,17 +11078,17 @@
       "industry": "Financial Services",
       "isin": "INE15B701018",
       "slope_data": {
-        "slope": 1.0008,
-        "raw_slope": 17.2299,
-        "r2": 0.0581,
+        "slope": 0.8182,
+        "raw_slope": 15.9319,
+        "r2": 0.0514,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 174.03,
+        "current": 173.52,
         "high52": 250.3,
-        "pct_from_high": -30.47
+        "pct_from_high": -30.68
       },
-      "beta": 0.945,
+      "beta": 0.941,
       "signal_color": "gray"
     },
     {
@@ -11098,17 +11098,17 @@
       "industry": "Financial Services",
       "isin": "INE202B01038",
       "slope_data": {
-        "slope": -7.175,
-        "raw_slope": -26.8104,
-        "r2": 0.2676,
+        "slope": -8.5532,
+        "raw_slope": -28.6073,
+        "r2": 0.299,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1841.5,
+        "current": 1825.7,
         "high52": 2310.5,
-        "pct_from_high": -20.3
+        "pct_from_high": -20.98
       },
-      "beta": 0.477,
+      "beta": 0.472,
       "signal_color": "faded_red"
     },
     {
@@ -11138,17 +11138,17 @@
       "industry": "Healthcare",
       "isin": "INE205C01021",
       "slope_data": {
-        "slope": -12.0506,
-        "raw_slope": -29.9402,
-        "r2": 0.4025,
+        "slope": -11.9762,
+        "raw_slope": -29.8828,
+        "r2": 0.4008,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1571.4,
-        "high52": 1963.38,
-        "pct_from_high": -19.96
+        "current": 1640.2,
+        "high52": 1935.14,
+        "pct_from_high": -15.24
       },
-      "beta": 0.828,
+      "beta": 0.841,
       "signal_color": "faded_red"
     },
     {
@@ -11258,17 +11258,17 @@
       "industry": "Capital Goods",
       "isin": "INE074A01025",
       "slope_data": {
-        "slope": -49.4478,
-        "raw_slope": -66.2612,
-        "r2": 0.7463,
+        "slope": -50.5607,
+        "raw_slope": -66.7237,
+        "r2": 0.7578,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 256.29,
+        "current": 254.61,
         "high52": 410.79,
-        "pct_from_high": -37.61
+        "pct_from_high": -38.02
       },
-      "beta": 0.505,
+      "beta": 0.501,
       "signal_color": "bright_red"
     },
     {
@@ -11318,15 +11318,15 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE726V01018",
       "slope_data": {
-        "slope": -23.6677,
-        "raw_slope": -46.3403,
-        "r2": 0.5107,
+        "slope": -26.9223,
+        "raw_slope": -48.1353,
+        "r2": 0.5593,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 621.2,
+        "current": 625.0,
         "high52": 806.55,
-        "pct_from_high": -22.98
+        "pct_from_high": -22.51
       },
       "beta": 0.961,
       "signal_color": "bright_red"
@@ -11358,17 +11358,17 @@
       "industry": "Construction Materials",
       "isin": "INE010A01011",
       "slope_data": {
-        "slope": -2.0535,
-        "raw_slope": -17.3266,
-        "r2": 0.1185,
+        "slope": -2.175,
+        "raw_slope": -17.6628,
+        "r2": 0.1231,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 102.83,
+        "current": 102.7,
         "high52": 151.9,
-        "pct_from_high": -32.3
+        "pct_from_high": -32.39
       },
-      "beta": 0.552,
+      "beta": 0.55,
       "signal_color": "gray"
     },
     {
@@ -11378,17 +11378,17 @@
       "industry": "Chemicals",
       "isin": "INE959A01019",
       "slope_data": {
-        "slope": -0.1143,
-        "raw_slope": -5.0648,
-        "r2": 0.0226,
+        "slope": -0.0109,
+        "raw_slope": -2.4065,
+        "r2": 0.0045,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 3736.6,
-        "high52": 3736.6,
+        "current": 3894.5,
+        "high52": 3894.5,
         "pct_from_high": 0.0
       },
-      "beta": 0.49,
+      "beta": 0.505,
       "signal_color": "gray"
     },
     {
@@ -11398,17 +11398,17 @@
       "industry": "Financial Services",
       "isin": "INE00F201020",
       "slope_data": {
-        "slope": -26.1483,
-        "raw_slope": -41.4804,
-        "r2": 0.6304,
+        "slope": -31.4068,
+        "raw_slope": -43.9071,
+        "r2": 0.7153,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2766.6,
+        "current": 2729.7,
         "high52": 3674.4,
-        "pct_from_high": -24.71
+        "pct_from_high": -25.71
       },
-      "beta": 0.94,
+      "beta": 0.931,
       "signal_color": "bright_red"
     },
     {
@@ -11438,17 +11438,17 @@
       "industry": "Realty",
       "isin": "INE323I01011",
       "slope_data": {
-        "slope": -13.2613,
-        "raw_slope": -25.7169,
-        "r2": 0.5157,
+        "slope": -13.0744,
+        "raw_slope": -25.5533,
+        "r2": 0.5117,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 198.73,
+        "current": 199.03,
         "high52": 259.49,
-        "pct_from_high": -23.42
+        "pct_from_high": -23.3
       },
-      "beta": 1.275,
+      "beta": 1.271,
       "signal_color": "bright_red"
     },
     {
@@ -11458,17 +11458,17 @@
       "industry": "Capital Goods",
       "isin": "INE0SII01026",
       "slope_data": {
-        "slope": 63.0794,
-        "raw_slope": 118.2768,
-        "r2": 0.5333,
+        "slope": 61.6897,
+        "raw_slope": 116.1087,
+        "r2": 0.5313,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1712.4,
+        "current": 1722.1,
         "high52": 1741.3,
-        "pct_from_high": -1.66
+        "pct_from_high": -1.1
       },
-      "beta": 1.036,
+      "beta": 1.034,
       "signal_color": "bright_green"
     },
     {
@@ -11478,17 +11478,17 @@
       "industry": "Services",
       "isin": "INE615P01015",
       "slope_data": {
-        "slope": 0.0011,
-        "raw_slope": 1.4228,
-        "r2": 0.0008,
+        "slope": -0.0001,
+        "raw_slope": -0.5802,
+        "r2": 0.0001,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 337.95,
+        "current": 342.35,
         "high52": 375.94,
-        "pct_from_high": -10.11
+        "pct_from_high": -8.94
       },
-      "beta": 0.804,
+      "beta": 0.806,
       "signal_color": "gray"
     },
     {
@@ -11498,17 +11498,17 @@
       "industry": "Capital Goods",
       "isin": "INE777K01022",
       "slope_data": {
-        "slope": -55.1342,
-        "raw_slope": -74.0037,
-        "r2": 0.745,
+        "slope": -57.7246,
+        "raw_slope": -75.368,
+        "r2": 0.7659,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1659.5,
+        "current": 1652.5,
         "high52": 2918.67,
-        "pct_from_high": -43.14
+        "pct_from_high": -43.38
       },
-      "beta": 0.555,
+      "beta": 0.551,
       "signal_color": "bright_red"
     },
     {
@@ -11558,17 +11558,17 @@
       "industry": "Capital Goods",
       "isin": "INE743M01012",
       "slope_data": {
-        "slope": -18.7354,
-        "raw_slope": -29.9759,
-        "r2": 0.625,
+        "slope": -18.3111,
+        "raw_slope": -29.6254,
+        "r2": 0.6181,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 352.55,
+        "current": 352.3,
         "high52": 480.46,
-        "pct_from_high": -26.62
+        "pct_from_high": -26.67
       },
-      "beta": 1.063,
+      "beta": 1.06,
       "signal_color": "bright_red"
     },
     {
@@ -11658,17 +11658,17 @@
       "industry": "Chemicals",
       "isin": "INE855B01025",
       "slope_data": {
-        "slope": -30.8769,
-        "raw_slope": -56.605,
-        "r2": 0.5455,
+        "slope": -31.8645,
+        "raw_slope": -57.369,
+        "r2": 0.5554,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 157.18,
+        "current": 162.46,
         "high52": 241.14,
-        "pct_from_high": -34.82
+        "pct_from_high": -32.63
       },
-      "beta": 1.26,
+      "beta": 1.268,
       "signal_color": "bright_red"
     },
     {
@@ -11678,17 +11678,17 @@
       "industry": "Healthcare",
       "isin": "INE961O01016",
       "slope_data": {
-        "slope": -36.6953,
-        "raw_slope": -50.5132,
-        "r2": 0.7264,
+        "slope": -35.2427,
+        "raw_slope": -49.8352,
+        "r2": 0.7072,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1338.0,
+        "current": 1331.2,
         "high52": 1598.6,
-        "pct_from_high": -16.3
+        "pct_from_high": -16.73
       },
-      "beta": 0.417,
+      "beta": 0.414,
       "signal_color": "bright_red"
     },
     {
@@ -11698,17 +11698,17 @@
       "industry": "Chemicals",
       "isin": "INE613A01020",
       "slope_data": {
-        "slope": -35.0459,
-        "raw_slope": -38.1901,
-        "r2": 0.9177,
+        "slope": -35.0627,
+        "raw_slope": -38.2121,
+        "r2": 0.9176,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 182.6,
+        "current": 181.46,
         "high52": 291.61,
-        "pct_from_high": -37.38
+        "pct_from_high": -37.77
       },
-      "beta": 0.954,
+      "beta": 0.949,
       "signal_color": "bright_red"
     },
     {
@@ -11778,17 +11778,17 @@
       "industry": "Consumer Services",
       "isin": "INE834M01019",
       "slope_data": {
-        "slope": -49.5233,
-        "raw_slope": -58.8397,
-        "r2": 0.8417,
+        "slope": -49.307,
+        "raw_slope": -58.6643,
+        "r2": 0.8405,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 23.86,
-        "high52": 43.79,
-        "pct_from_high": -45.51
+        "current": 23.22,
+        "high52": 43.36,
+        "pct_from_high": -46.45
       },
-      "beta": 1.683,
+      "beta": 1.668,
       "signal_color": "bright_red"
     },
     {
@@ -11798,17 +11798,17 @@
       "industry": "Power",
       "isin": "INE399K01017",
       "slope_data": {
-        "slope": -49.5873,
-        "raw_slope": -61.5198,
-        "r2": 0.806,
+        "slope": -48.6276,
+        "raw_slope": -60.9086,
+        "r2": 0.7984,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 6.46,
+        "current": 6.39,
         "high52": 10.29,
-        "pct_from_high": -37.22
+        "pct_from_high": -37.9
       },
-      "beta": 1.072,
+      "beta": 1.064,
       "signal_color": "bright_red"
     },
     {
@@ -11998,17 +11998,17 @@
       "industry": "Telecommunication",
       "isin": "INE450U01017",
       "slope_data": {
-        "slope": -39.1577,
-        "raw_slope": -50.4839,
-        "r2": 0.7756,
+        "slope": -38.0176,
+        "raw_slope": -49.8132,
+        "r2": 0.7632,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 436.35,
+        "current": 438.95,
         "high52": 711.4,
-        "pct_from_high": -38.66
+        "pct_from_high": -38.3
       },
-      "beta": 1.016,
+      "beta": 1.015,
       "signal_color": "bright_red"
     },
     {
@@ -12018,17 +12018,17 @@
       "industry": "Healthcare",
       "isin": "INE506V01022",
       "slope_data": {
-        "slope": 0.6042,
-        "raw_slope": 15.9479,
-        "r2": 0.0379,
+        "slope": 0.807,
+        "raw_slope": 17.8838,
+        "r2": 0.0451,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1980.2,
+        "current": 1970.0,
         "high52": 1980.2,
-        "pct_from_high": 0.0
+        "pct_from_high": -0.52
       },
-      "beta": 0.347,
+      "beta": 0.342,
       "signal_color": "gray"
     },
     {
@@ -12058,17 +12058,17 @@
       "industry": "Financial Services",
       "isin": "INE018E01016",
       "slope_data": {
-        "slope": -28.8019,
-        "raw_slope": -43.8079,
-        "r2": 0.6575,
+        "slope": -28.8517,
+        "raw_slope": -43.8379,
+        "r2": 0.6581,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 557.95,
+        "current": 562.55,
         "high52": 898.4,
-        "pct_from_high": -37.9
+        "pct_from_high": -37.38
       },
-      "beta": 1.231,
+      "beta": 1.23,
       "signal_color": "bright_red"
     },
     {
@@ -12118,17 +12118,17 @@
       "industry": "Capital Goods",
       "isin": "INE2J8701016",
       "slope_data": {
-        "slope": -13.1704,
-        "raw_slope": -35.2818,
-        "r2": 0.3733,
+        "slope": -12.7522,
+        "raw_slope": -34.9622,
+        "r2": 0.3647,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2746.6,
+        "current": 2713.8,
         "high52": 3062.8,
-        "pct_from_high": -10.32
+        "pct_from_high": -11.39
       },
-      "beta": 0.321,
+      "beta": 0.315,
       "signal_color": "faded_red"
     },
     {
@@ -12138,17 +12138,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE640A01023",
       "slope_data": {
-        "slope": -12.4863,
-        "raw_slope": -24.9693,
-        "r2": 0.5001,
+        "slope": -13.4722,
+        "raw_slope": -25.6394,
+        "r2": 0.5255,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1419.0,
+        "current": 1423.9,
         "high52": 1902.63,
-        "pct_from_high": -25.42
+        "pct_from_high": -25.16
       },
-      "beta": 0.686,
+      "beta": 0.685,
       "signal_color": "bright_red"
     },
     {
@@ -12158,17 +12158,17 @@
       "industry": "Consumer Durables",
       "isin": "INE01IU01018",
       "slope_data": {
-        "slope": 82.6783,
-        "raw_slope": 142.1756,
-        "r2": 0.5815,
+        "slope": 77.3101,
+        "raw_slope": 136.1678,
+        "r2": 0.5678,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 893.45,
+        "current": 921.8,
         "high52": 1060.6,
-        "pct_from_high": -15.76
+        "pct_from_high": -13.09
       },
-      "beta": 1.135,
+      "beta": 1.142,
       "signal_color": "bright_green"
     },
     {
@@ -12198,18 +12198,18 @@
       "industry": "Chemicals",
       "isin": "INE647A01010",
       "slope_data": {
-        "slope": -4.7674,
-        "raw_slope": -16.3607,
-        "r2": 0.2914,
+        "slope": -3.6667,
+        "raw_slope": -15.0519,
+        "r2": 0.2436,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2602.9,
+        "current": 2622.6,
         "high52": 3100.08,
-        "pct_from_high": -16.04
+        "pct_from_high": -15.4
       },
       "beta": 0.935,
-      "signal_color": "faded_red"
+      "signal_color": "gray"
     },
     {
       "name": "Saatvik Green Energy Ltd.",
@@ -12238,17 +12238,17 @@
       "industry": "Consumer Durables",
       "isin": "INE429E01023",
       "slope_data": {
-        "slope": -8.0655,
-        "raw_slope": -33.1488,
-        "r2": 0.2433,
+        "slope": -6.5737,
+        "raw_slope": -31.0947,
+        "r2": 0.2114,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1527.5,
-        "high52": 2485.73,
-        "pct_from_high": -38.55
+        "current": 1497.1,
+        "high52": 2439.36,
+        "pct_from_high": -38.63
       },
-      "beta": 0.755,
+      "beta": 0.745,
       "signal_color": "gray"
     },
     {
@@ -12298,17 +12298,17 @@
       "industry": "Consumer Services",
       "isin": "INE08U801020",
       "slope_data": {
-        "slope": -5.7977,
-        "raw_slope": -23.6171,
-        "r2": 0.2455,
+        "slope": -5.0579,
+        "raw_slope": -22.3107,
+        "r2": 0.2267,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 152.52,
+        "current": 153.2,
         "high52": 200.55,
-        "pct_from_high": -23.95
+        "pct_from_high": -23.61
       },
-      "beta": 1.152,
+      "beta": 1.148,
       "signal_color": "gray"
     },
     {
@@ -12378,17 +12378,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE953O01021",
       "slope_data": {
-        "slope": 105.4933,
-        "raw_slope": 140.0702,
-        "r2": 0.7531,
+        "slope": 104.6427,
+        "raw_slope": 138.7879,
+        "r2": 0.754,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 5100.1,
-        "high52": 5100.1,
+        "current": 5132.6,
+        "high52": 5132.6,
         "pct_from_high": 0.0
       },
-      "beta": 1.147,
+      "beta": 1.144,
       "signal_color": "bright_green"
     },
     {
@@ -12398,17 +12398,17 @@
       "industry": "Consumer Services",
       "isin": "INE806T01020",
       "slope_data": {
-        "slope": -3.3548,
-        "raw_slope": -24.5726,
-        "r2": 0.1365,
+        "slope": -4.6385,
+        "raw_slope": -26.8497,
+        "r2": 0.1728,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 203.77,
+        "current": 206.13,
         "high52": 262.7,
-        "pct_from_high": -22.43
+        "pct_from_high": -21.53
       },
-      "beta": 1.239,
+      "beta": 1.24,
       "signal_color": "gray"
     },
     {
@@ -12418,15 +12418,15 @@
       "industry": "Metals & Mining",
       "isin": "INE385C01021",
       "slope_data": {
-        "slope": -21.0384,
-        "raw_slope": -34.78,
-        "r2": 0.6049,
+        "slope": -21.1653,
+        "raw_slope": -34.865,
+        "r2": 0.6071,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 458.1,
+        "current": 459.75,
         "high52": 610.36,
-        "pct_from_high": -24.95
+        "pct_from_high": -24.68
       },
       "beta": 0.637,
       "signal_color": "bright_red"
@@ -12438,17 +12438,17 @@
       "industry": "Media Entertainment & Publication",
       "isin": "INE979A01025",
       "slope_data": {
-        "slope": 36.0099,
-        "raw_slope": 88.7957,
-        "r2": 0.4055,
+        "slope": 37.6983,
+        "raw_slope": 90.7369,
+        "r2": 0.4155,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 615.65,
+        "current": 589.35,
         "high52": 677.35,
-        "pct_from_high": -9.11
+        "pct_from_high": -12.99
       },
-      "beta": 0.702,
+      "beta": 0.68,
       "signal_color": "faded_green"
     },
     {
@@ -12498,17 +12498,17 @@
       "industry": "Financial Services",
       "isin": "INE04VU01023",
       "slope_data": {
-        "slope": -40.7486,
-        "raw_slope": -58.6041,
-        "r2": 0.6953,
+        "slope": -43.2067,
+        "raw_slope": -59.9173,
+        "r2": 0.7211,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 286.2,
+        "current": 285.7,
         "high52": 414.63,
-        "pct_from_high": -30.97
+        "pct_from_high": -31.1
       },
-      "beta": 0.9,
+      "beta": 0.897,
       "signal_color": "bright_red"
     },
     {
@@ -12558,17 +12558,17 @@
       "industry": "Chemicals",
       "isin": "INE221J01015",
       "slope_data": {
-        "slope": -38.6318,
-        "raw_slope": -47.4828,
-        "r2": 0.8136,
+        "slope": -37.4584,
+        "raw_slope": -46.3962,
+        "r2": 0.8074,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 679.45,
+        "current": 687.2,
         "high52": 1242.26,
-        "pct_from_high": -45.31
+        "pct_from_high": -44.68
       },
-      "beta": 0.965,
+      "beta": 0.967,
       "signal_color": "bright_red"
     },
     {
@@ -12578,17 +12578,17 @@
       "industry": "Financial Services",
       "isin": "INE932X01026",
       "slope_data": {
-        "slope": 0.1335,
-        "raw_slope": 9.4723,
-        "r2": 0.0141,
+        "slope": 0.1059,
+        "raw_slope": 8.7637,
+        "r2": 0.0121,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 174.09,
+        "current": 172.65,
         "high52": 227.65,
-        "pct_from_high": -23.53
+        "pct_from_high": -24.16
       },
-      "beta": 1.14,
+      "beta": 1.132,
       "signal_color": "gray"
     },
     {
@@ -12598,17 +12598,17 @@
       "industry": "Consumer Durables",
       "isin": "INE916U01025",
       "slope_data": {
-        "slope": -44.0111,
-        "raw_slope": -57.0377,
-        "r2": 0.7716,
+        "slope": -43.2436,
+        "raw_slope": -56.3995,
+        "r2": 0.7667,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 553.8,
+        "current": 557.75,
         "high52": 808.95,
-        "pct_from_high": -31.54
+        "pct_from_high": -31.05
       },
-      "beta": 0.823,
+      "beta": 0.824,
       "signal_color": "bright_red"
     },
     {
@@ -12718,18 +12718,18 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE526E01018",
       "slope_data": {
-        "slope": -3.0309,
-        "raw_slope": -13.4502,
-        "r2": 0.2253,
+        "slope": -4.1394,
+        "raw_slope": -14.8985,
+        "r2": 0.2778,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 4216.5,
+        "current": 4193.8,
         "high52": 4749.2,
-        "pct_from_high": -11.22
+        "pct_from_high": -11.69
       },
-      "beta": 1.061,
-      "signal_color": "gray"
+      "beta": 1.054,
+      "signal_color": "faded_red"
     },
     {
       "name": "Shyam Metalics and Energy Ltd.",
@@ -12738,17 +12738,17 @@
       "industry": "Capital Goods",
       "isin": "INE810G01011",
       "slope_data": {
-        "slope": 120.4574,
-        "raw_slope": 144.3933,
-        "r2": 0.8342,
+        "slope": 125.8625,
+        "raw_slope": 149.034,
+        "r2": 0.8445,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1344.4,
+        "current": 1353.9,
         "high52": 1390.2,
-        "pct_from_high": -3.29
+        "pct_from_high": -2.61
       },
-      "beta": 0.859,
+      "beta": 0.858,
       "signal_color": "bright_green"
     },
     {
@@ -12778,17 +12778,17 @@
       "industry": "Capital Goods",
       "isin": "INE003A01024",
       "slope_data": {
-        "slope": -13.4381,
-        "raw_slope": -30.9171,
-        "r2": 0.4347,
+        "slope": -14.047,
+        "raw_slope": -31.3272,
+        "r2": 0.4484,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 3665.0,
+        "current": 3672.0,
         "high52": 4114.0,
-        "pct_from_high": -10.91
+        "pct_from_high": -10.74
       },
-      "beta": 0.983,
+      "beta": 0.98,
       "signal_color": "faded_red"
     },
     {
@@ -12798,17 +12798,17 @@
       "industry": "Realty",
       "isin": "INE903U01023",
       "slope_data": {
-        "slope": -0.0761,
-        "raw_slope": -6.4035,
-        "r2": 0.0119,
+        "slope": -0.0203,
+        "raw_slope": -4.195,
+        "r2": 0.0048,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 867.55,
+        "current": 859.8,
         "high52": 1146.5,
-        "pct_from_high": -24.33
+        "pct_from_high": -25.01
       },
-      "beta": 1.029,
+      "beta": 1.022,
       "signal_color": "gray"
     },
     {
@@ -12838,17 +12838,17 @@
       "industry": "Services",
       "isin": "INE0NAZ01010",
       "slope_data": {
-        "slope": -0.015,
-        "raw_slope": -3.3786,
-        "r2": 0.0045,
+        "slope": -0.035,
+        "raw_slope": -4.4546,
+        "r2": 0.0078,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 492.5,
+        "current": 490.7,
         "high52": 552.65,
-        "pct_from_high": -10.88
+        "pct_from_high": -11.21
       },
-      "beta": 1.011,
+      "beta": 1.007,
       "signal_color": "gray"
     },
     {
@@ -12858,17 +12858,17 @@
       "industry": "Realty",
       "isin": "INE671H01015",
       "slope_data": {
-        "slope": -2.7876,
-        "raw_slope": -18.0041,
-        "r2": 0.1548,
+        "slope": -2.0089,
+        "raw_slope": -16.1415,
+        "r2": 0.1245,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1321.5,
+        "current": 1303.2,
         "high52": 1570.46,
-        "pct_from_high": -15.85
+        "pct_from_high": -17.02
       },
-      "beta": 1.006,
+      "beta": 0.998,
       "signal_color": "gray"
     },
     {
@@ -12878,17 +12878,17 @@
       "industry": "Chemicals",
       "isin": "INE343H01029",
       "slope_data": {
-        "slope": -0.0122,
-        "raw_slope": -3.0238,
-        "r2": 0.004,
+        "slope": -0.0209,
+        "raw_slope": -3.5958,
+        "r2": 0.0058,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 20040.0,
+        "current": 19865.0,
         "high52": 22455.0,
-        "pct_from_high": -10.75
+        "pct_from_high": -11.53
       },
-      "beta": 0.686,
+      "beta": 0.68,
       "signal_color": "gray"
     },
     {
@@ -12958,17 +12958,17 @@
       "industry": "Realty",
       "isin": "INE0V9Q01010",
       "slope_data": {
-        "slope": 107.3104,
-        "raw_slope": 162.794,
-        "r2": 0.6592,
+        "slope": 105.4279,
+        "raw_slope": 161.1809,
+        "r2": 0.6541,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 234.98,
+        "current": 230.26,
         "high52": 248.03,
-        "pct_from_high": -5.26
+        "pct_from_high": -7.16
       },
-      "beta": 1.203,
+      "beta": 1.19,
       "signal_color": "bright_green"
     },
     {
@@ -12978,17 +12978,17 @@
       "industry": "Construction Materials",
       "isin": "INE460H01021",
       "slope_data": {
-        "slope": -30.9315,
-        "raw_slope": -43.5155,
-        "r2": 0.7108,
+        "slope": -30.6773,
+        "raw_slope": -43.3256,
+        "r2": 0.7081,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 170.08,
+        "current": 166.39,
         "high52": 237.21,
-        "pct_from_high": -28.3
+        "pct_from_high": -29.85
       },
-      "beta": 0.514,
+      "beta": 0.504,
       "signal_color": "bright_red"
     },
     {
@@ -12998,18 +12998,18 @@
       "industry": "Financial Services",
       "isin": "INE575P01011",
       "slope_data": {
-        "slope": -4.0528,
-        "raw_slope": -15.8902,
-        "r2": 0.255,
+        "slope": -2.5827,
+        "raw_slope": -13.8872,
+        "r2": 0.186,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 589.0,
+        "current": 604.7,
         "high52": 610.4,
-        "pct_from_high": -3.51
+        "pct_from_high": -0.93
       },
-      "beta": 0.415,
-      "signal_color": "faded_red"
+      "beta": 0.424,
+      "signal_color": "gray"
     },
     {
       "name": "State Bank of India",
@@ -13098,17 +13098,17 @@
       "industry": "Healthcare",
       "isin": "INE939A01011",
       "slope_data": {
-        "slope": -0.206,
-        "raw_slope": -9.7679,
-        "r2": 0.0211,
+        "slope": -0.2839,
+        "raw_slope": -10.8508,
+        "r2": 0.0262,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 988.8,
+        "current": 990.05,
         "high52": 1235.1,
-        "pct_from_high": -19.94
+        "pct_from_high": -19.84
       },
-      "beta": 0.47,
+      "beta": 0.469,
       "signal_color": "gray"
     },
     {
@@ -13118,17 +13118,17 @@
       "industry": "Chemicals",
       "isin": "INE189B01011",
       "slope_data": {
-        "slope": -46.9617,
-        "raw_slope": -56.124,
-        "r2": 0.8367,
+        "slope": -46.2316,
+        "raw_slope": -55.4677,
+        "r2": 0.8335,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1731.6,
+        "current": 1794.6,
         "high52": 2463.24,
-        "pct_from_high": -29.7
+        "pct_from_high": -27.14
       },
-      "beta": 0.64,
+      "beta": 0.652,
       "signal_color": "bright_red"
     },
     {
@@ -13198,17 +13198,17 @@
       "industry": "Chemicals",
       "isin": "INE258G01013",
       "slope_data": {
-        "slope": -73.7893,
-        "raw_slope": -82.2439,
-        "r2": 0.8972,
+        "slope": -73.1803,
+        "raw_slope": -82.0321,
+        "r2": 0.8921,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 358.0,
+        "current": 360.25,
         "high52": 564.95,
-        "pct_from_high": -36.63
+        "pct_from_high": -36.23
       },
-      "beta": 1.041,
+      "beta": 1.04,
       "signal_color": "bright_red"
     },
     {
@@ -13298,17 +13298,17 @@
       "industry": "Realty",
       "isin": "INE805D01034",
       "slope_data": {
-        "slope": 0.2595,
-        "raw_slope": 9.5782,
-        "r2": 0.0271,
+        "slope": 0.5287,
+        "raw_slope": 12.3125,
+        "r2": 0.0429,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 332.65,
+        "current": 320.95,
         "high52": 429.15,
-        "pct_from_high": -22.49
+        "pct_from_high": -25.21
       },
-      "beta": 1.597,
+      "beta": 1.578,
       "signal_color": "gray"
     },
     {
@@ -13318,18 +13318,18 @@
       "industry": "Capital Goods",
       "isin": "INE195A01028",
       "slope_data": {
-        "slope": -10.743,
-        "raw_slope": -23.7515,
-        "r2": 0.4523,
+        "slope": -12.5972,
+        "raw_slope": -25.168,
+        "r2": 0.5005,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 3146.3,
+        "current": 3160.2,
         "high52": 4009.1,
-        "pct_from_high": -21.52
+        "pct_from_high": -21.17
       },
       "beta": 0.723,
-      "signal_color": "faded_red"
+      "signal_color": "bright_red"
     },
     {
       "name": "Supreme Petrochem Ltd.",
@@ -13338,17 +13338,17 @@
       "industry": "Chemicals",
       "isin": "INE663A01033",
       "slope_data": {
-        "slope": -0.2128,
-        "raw_slope": -9.8187,
-        "r2": 0.0217,
+        "slope": -0.271,
+        "raw_slope": -10.6489,
+        "r2": 0.0254,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 687.6,
+        "current": 683.35,
         "high52": 879.11,
-        "pct_from_high": -21.78
+        "pct_from_high": -22.27
       },
-      "beta": 0.612,
+      "beta": 0.608,
       "signal_color": "gray"
     },
     {
@@ -13378,17 +13378,17 @@
       "industry": "Capital Goods",
       "isin": "INE335A01020",
       "slope_data": {
-        "slope": -14.9621,
-        "raw_slope": -28.4565,
-        "r2": 0.5258,
+        "slope": -14.5677,
+        "raw_slope": -28.0497,
+        "r2": 0.5194,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 205.56,
+        "current": 204.52,
         "high52": 276.95,
-        "pct_from_high": -25.78
+        "pct_from_high": -26.15
       },
-      "beta": 0.985,
+      "beta": 0.98,
       "signal_color": "bright_red"
     },
     {
@@ -13498,17 +13498,17 @@
       "industry": "Realty",
       "isin": "INE0EK901012",
       "slope_data": {
-        "slope": -2.2901,
-        "raw_slope": -17.6573,
-        "r2": 0.1297,
+        "slope": -1.785,
+        "raw_slope": -16.2679,
+        "r2": 0.1097,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 129.45,
+        "current": 127.74,
         "high52": 182.57,
-        "pct_from_high": -29.1
+        "pct_from_high": -30.03
       },
-      "beta": 1.298,
+      "beta": 1.288,
       "signal_color": "gray"
     },
     {
@@ -13518,17 +13518,17 @@
       "industry": "Consumer Services",
       "isin": "INE673O01025",
       "slope_data": {
-        "slope": -3.3499,
-        "raw_slope": -17.1286,
-        "r2": 0.1956,
+        "slope": -4.7647,
+        "raw_slope": -19.1137,
+        "r2": 0.2493,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1501.4,
+        "current": 1519.0,
         "high52": 1745.1,
-        "pct_from_high": -13.96
+        "pct_from_high": -12.96
       },
-      "beta": 1.009,
+      "beta": 1.01,
       "signal_color": "gray"
     },
     {
@@ -13558,17 +13558,17 @@
       "industry": "Financial Services",
       "isin": "INE202Z01029",
       "slope_data": {
-        "slope": -0.238,
-        "raw_slope": -7.8296,
-        "r2": 0.0304,
+        "slope": -0.1187,
+        "raw_slope": -6.2824,
+        "r2": 0.0189,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 451.0,
-        "high52": 514.67,
-        "pct_from_high": -12.37
+        "current": 451.6,
+        "high52": 495.49,
+        "pct_from_high": -8.86
       },
-      "beta": 1.222,
+      "beta": 1.219,
       "signal_color": "gray"
     },
     {
@@ -13578,17 +13578,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE494B01023",
       "slope_data": {
-        "slope": 0.3455,
-        "raw_slope": 9.2333,
-        "r2": 0.0374,
+        "slope": 0.2299,
+        "raw_slope": 7.9237,
+        "r2": 0.029,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 4375.0,
+        "current": 4365.0,
         "high52": 4613.9,
-        "pct_from_high": -5.18
+        "pct_from_high": -5.39
       },
-      "beta": 1.144,
+      "beta": 1.139,
       "signal_color": "gray"
     },
     {
@@ -13718,17 +13718,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE192A01025",
       "slope_data": {
-        "slope": 0.083,
-        "raw_slope": 6.5843,
-        "r2": 0.0126,
+        "slope": 0.2454,
+        "raw_slope": 9.5821,
+        "r2": 0.0256,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1117.8,
+        "current": 1137.4,
         "high52": 1260.34,
-        "pct_from_high": -11.31
+        "pct_from_high": -9.75
       },
-      "beta": 0.566,
+      "beta": 0.571,
       "signal_color": "gray"
     },
     {
@@ -13758,17 +13758,17 @@
       "industry": "Financial Services",
       "isin": "INE672A01026",
       "slope_data": {
-        "slope": -20.4875,
-        "raw_slope": -37.837,
-        "r2": 0.5415,
+        "slope": -19.6563,
+        "raw_slope": -37.3613,
+        "r2": 0.5261,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 640.7,
-        "high52": 754.66,
-        "pct_from_high": -15.1
+        "current": 627.75,
+        "high52": 741.92,
+        "pct_from_high": -15.39
       },
-      "beta": 0.864,
+      "beta": 0.853,
       "signal_color": "bright_red"
     },
     {
@@ -13858,17 +13858,17 @@
       "industry": "Information Technology",
       "isin": "INE142M01025",
       "slope_data": {
-        "slope": -26.6258,
-        "raw_slope": -45.8376,
-        "r2": 0.5809,
+        "slope": -28.1905,
+        "raw_slope": -46.5511,
+        "r2": 0.6056,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 709.45,
+        "current": 706.25,
         "high52": 879.15,
-        "pct_from_high": -19.3
+        "pct_from_high": -19.67
       },
-      "beta": 0.957,
+      "beta": 0.952,
       "signal_color": "bright_red"
     },
     {
@@ -13938,17 +13938,17 @@
       "industry": "Capital Goods",
       "isin": "INE011K01018",
       "slope_data": {
-        "slope": 0.1504,
-        "raw_slope": 11.6627,
-        "r2": 0.0129,
+        "slope": 0.034,
+        "raw_slope": 6.982,
+        "r2": 0.0049,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1591.9,
+        "current": 1567.3,
         "high52": 2129.0,
-        "pct_from_high": -25.23
+        "pct_from_high": -26.38
       },
-      "beta": 0.849,
+      "beta": 0.84,
       "signal_color": "gray"
     },
     {
@@ -13958,17 +13958,17 @@
       "industry": "Telecommunication",
       "isin": "INE010J01012",
       "slope_data": {
-        "slope": -42.8859,
-        "raw_slope": -61.2097,
-        "r2": 0.7006,
+        "slope": -43.9226,
+        "raw_slope": -61.7324,
+        "r2": 0.7115,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 427.7,
+        "current": 411.1,
         "high52": 632.35,
-        "pct_from_high": -32.36
+        "pct_from_high": -34.99
       },
-      "beta": 1.159,
+      "beta": 1.138,
       "signal_color": "bright_red"
     },
     {
@@ -13978,17 +13978,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE19RI01016",
       "slope_data": {
-        "slope": -47.3479,
-        "raw_slope": -55.4451,
-        "r2": 0.854,
+        "slope": -47.308,
+        "raw_slope": -55.4257,
+        "r2": 0.8535,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 452.25,
+        "current": 450.05,
         "high52": 651.35,
-        "pct_from_high": -30.57
+        "pct_from_high": -30.91
       },
-      "beta": 0.919,
+      "beta": 0.914,
       "signal_color": "bright_red"
     },
     {
@@ -13998,17 +13998,17 @@
       "industry": "Capital Goods",
       "isin": "INE621L01012",
       "slope_data": {
-        "slope": 0.5209,
-        "raw_slope": 13.0655,
-        "r2": 0.0399,
+        "slope": 0.703,
+        "raw_slope": 14.5603,
+        "r2": 0.0483,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 119.4,
+        "current": 119.04,
         "high52": 139.2,
-        "pct_from_high": -14.22
+        "pct_from_high": -14.48
       },
-      "beta": 1.57,
+      "beta": 1.563,
       "signal_color": "gray"
     },
     {
@@ -14038,17 +14038,17 @@
       "industry": "Capital Goods",
       "isin": "INE294Z01018",
       "slope_data": {
-        "slope": -23.7797,
-        "raw_slope": -55.945,
-        "r2": 0.4251,
+        "slope": -20.9214,
+        "raw_slope": -53.6766,
+        "r2": 0.3898,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1722.8,
+        "current": 1711.4,
         "high52": 2329.68,
-        "pct_from_high": -26.05
+        "pct_from_high": -26.54
       },
-      "beta": 1.188,
+      "beta": 1.182,
       "signal_color": "faded_red"
     },
     {
@@ -14078,17 +14078,17 @@
       "industry": "Construction Materials",
       "isin": "INE331A01037",
       "slope_data": {
-        "slope": -25.2617,
-        "raw_slope": -40.6735,
-        "r2": 0.6211,
+        "slope": -25.02,
+        "raw_slope": -40.5085,
+        "r2": 0.6176,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 798.7,
+        "current": 794.1,
         "high52": 1201.62,
-        "pct_from_high": -33.53
+        "pct_from_high": -33.91
       },
-      "beta": 0.995,
+      "beta": 0.99,
       "signal_color": "bright_red"
     },
     {
@@ -14098,17 +14098,17 @@
       "industry": "Capital Goods",
       "isin": "INE152A01029",
       "slope_data": {
-        "slope": -71.9897,
-        "raw_slope": -75.5641,
-        "r2": 0.9527,
+        "slope": -71.6612,
+        "raw_slope": -75.3095,
+        "r2": 0.9516,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2746.9,
+        "current": 2745.7,
         "high52": 5138.51,
-        "pct_from_high": -46.54
+        "pct_from_high": -46.57
       },
-      "beta": 0.301,
+      "beta": 0.3,
       "signal_color": "bright_red"
     },
     {
@@ -14138,17 +14138,17 @@
       "industry": "Healthcare",
       "isin": "INE594H01019",
       "slope_data": {
-        "slope": -31.9798,
-        "raw_slope": -49.1854,
-        "r2": 0.6502,
+        "slope": -31.1326,
+        "raw_slope": -48.7532,
+        "r2": 0.6386,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 525.1,
+        "current": 525.35,
         "high52": 649.35,
-        "pct_from_high": -19.13
+        "pct_from_high": -19.1
       },
-      "beta": 0.446,
+      "beta": 0.445,
       "signal_color": "bright_red"
     },
     {
@@ -14178,17 +14178,17 @@
       "industry": "Capital Goods",
       "isin": "INE508G01029",
       "slope_data": {
-        "slope": -1.2574,
-        "raw_slope": -17.6421,
-        "r2": 0.0713,
+        "slope": -0.7296,
+        "raw_slope": -14.848,
+        "r2": 0.0491,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 205.73,
+        "current": 201.92,
         "high52": 214.56,
-        "pct_from_high": -4.12
+        "pct_from_high": -5.89
       },
-      "beta": 1.33,
+      "beta": 1.318,
       "signal_color": "gray"
     },
     {
@@ -14218,17 +14218,17 @@
       "industry": "Media Entertainment & Publication",
       "isin": "INE716B01029",
       "slope_data": {
-        "slope": 61.9567,
-        "raw_slope": 98.95,
-        "r2": 0.6261,
+        "slope": 69.4815,
+        "raw_slope": 104.9864,
+        "r2": 0.6618,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 812.85,
+        "current": 809.2,
         "high52": 833.15,
-        "pct_from_high": -2.44
+        "pct_from_high": -2.87
       },
-      "beta": 0.54,
+      "beta": 0.536,
       "signal_color": "bright_green"
     },
     {
@@ -14258,17 +14258,17 @@
       "industry": "Consumer Durables",
       "isin": "INE280A01028",
       "slope_data": {
-        "slope": -8.7441,
-        "raw_slope": -25.8924,
-        "r2": 0.3377,
+        "slope": -9.2405,
+        "raw_slope": -26.3399,
+        "r2": 0.3508,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 4575.0,
+        "current": 4668.4,
         "high52": 5169.2,
-        "pct_from_high": -11.5
+        "pct_from_high": -9.69
       },
-      "beta": 0.983,
+      "beta": 0.988,
       "signal_color": "faded_red"
     },
     {
@@ -14298,17 +14298,17 @@
       "industry": "Power",
       "isin": "INE813H01021",
       "slope_data": {
-        "slope": -21.3861,
-        "raw_slope": -33.1774,
-        "r2": 0.6446,
+        "slope": -20.6507,
+        "raw_slope": -32.1809,
+        "r2": 0.6417,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1166.4,
+        "current": 1171.3,
         "high52": 1766.38,
-        "pct_from_high": -33.97
+        "pct_from_high": -33.69
       },
-      "beta": 0.771,
+      "beta": 0.77,
       "signal_color": "bright_red"
     },
     {
@@ -14358,17 +14358,17 @@
       "industry": "Consumer Services",
       "isin": "INE103V01028",
       "slope_data": {
-        "slope": -35.3187,
-        "raw_slope": -41.9409,
-        "r2": 0.8421,
+        "slope": -36.358,
+        "raw_slope": -42.461,
+        "r2": 0.8563,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1135.0,
+        "current": 1130.5,
         "high52": 1417.3,
-        "pct_from_high": -19.92
+        "pct_from_high": -20.24
       },
-      "beta": 0.544,
+      "beta": 0.541,
       "signal_color": "bright_red"
     },
     {
@@ -14418,17 +14418,17 @@
       "industry": "Fast Moving Consumer Goods",
       "isin": "INE256C01024",
       "slope_data": {
-        "slope": -2.2021,
-        "raw_slope": -21.2458,
-        "r2": 0.1036,
+        "slope": -1.9326,
+        "raw_slope": -20.4863,
+        "r2": 0.0943,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 265.84,
+        "current": 270.69,
         "high52": 475.05,
-        "pct_from_high": -44.04
+        "pct_from_high": -43.02
       },
-      "beta": 0.99,
+      "beta": 0.994,
       "signal_color": "gray"
     },
     {
@@ -14518,18 +14518,18 @@
       "industry": "Chemicals",
       "isin": "INE628A01036",
       "slope_data": {
-        "slope": -5.8719,
-        "raw_slope": -22.498,
-        "r2": 0.261,
+        "slope": -4.9205,
+        "raw_slope": -21.0682,
+        "r2": 0.2336,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 556.0,
+        "current": 556.1,
         "high52": 797.63,
-        "pct_from_high": -30.29
+        "pct_from_high": -30.28
       },
-      "beta": 1.09,
-      "signal_color": "faded_red"
+      "beta": 1.087,
+      "signal_color": "gray"
     },
     {
       "name": "UTI Asset Management Company Ltd.",
@@ -14538,17 +14538,17 @@
       "industry": "Financial Services",
       "isin": "INE094J01016",
       "slope_data": {
-        "slope": -15.6865,
-        "raw_slope": -24.8628,
-        "r2": 0.6309,
+        "slope": -15.7096,
+        "raw_slope": -24.8785,
+        "r2": 0.6315,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 847.05,
+        "current": 843.75,
         "high52": 1106.6,
-        "pct_from_high": -23.45
+        "pct_from_high": -23.75
       },
-      "beta": 0.927,
+      "beta": 0.923,
       "signal_color": "bright_red"
     },
     {
@@ -14558,17 +14558,17 @@
       "industry": "Financial Services",
       "isin": "INE551W01018",
       "slope_data": {
-        "slope": -40.708,
-        "raw_slope": -51.4629,
-        "r2": 0.791,
+        "slope": -41.1883,
+        "raw_slope": -51.8783,
+        "r2": 0.7939,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 54.3,
+        "current": 54.28,
         "high52": 72.47,
-        "pct_from_high": -25.07
+        "pct_from_high": -25.1
       },
-      "beta": 1.298,
+      "beta": 1.294,
       "signal_color": "bright_red"
     },
     {
@@ -14578,17 +14578,17 @@
       "industry": "Construction Materials",
       "isin": "INE481G01011",
       "slope_data": {
-        "slope": 0.7258,
-        "raw_slope": 13.2736,
-        "r2": 0.0547,
+        "slope": 0.9243,
+        "raw_slope": 14.4751,
+        "r2": 0.0639,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 11869.0,
+        "current": 12070.0,
         "high52": 12939.0,
-        "pct_from_high": -8.27
+        "pct_from_high": -6.72
       },
-      "beta": 1.273,
+      "beta": 1.276,
       "signal_color": "gray"
     },
     {
@@ -14678,17 +14678,17 @@
       "industry": "Capital Goods",
       "isin": "INE228A01035",
       "slope_data": {
-        "slope": -11.8292,
-        "raw_slope": -24.9664,
-        "r2": 0.4738,
+        "slope": -12.7791,
+        "raw_slope": -25.8536,
+        "r2": 0.4943,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 449.8,
+        "current": 449.35,
         "high52": 535.05,
-        "pct_from_high": -15.93
+        "pct_from_high": -16.02
       },
-      "beta": 0.988,
+      "beta": 0.984,
       "signal_color": "faded_red"
     },
     {
@@ -14698,17 +14698,17 @@
       "industry": "Consumer Durables",
       "isin": "INE951I01027",
       "slope_data": {
-        "slope": -11.578,
-        "raw_slope": -31.9625,
-        "r2": 0.3622,
+        "slope": -12.8181,
+        "raw_slope": -32.8739,
+        "r2": 0.3899,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 304.3,
+        "current": 300.7,
         "high52": 350.28,
-        "pct_from_high": -13.13
+        "pct_from_high": -14.16
       },
-      "beta": 0.678,
+      "beta": 0.671,
       "signal_color": "faded_red"
     },
     {
@@ -14738,17 +14738,17 @@
       "industry": "Consumer Durables",
       "isin": "INE054A01027",
       "slope_data": {
-        "slope": -47.6526,
-        "raw_slope": -57.006,
-        "r2": 0.8359,
+        "slope": -49.3772,
+        "raw_slope": -58.002,
+        "r2": 0.8513,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 242.41,
+        "current": 232.64,
         "high52": 408.05,
-        "pct_from_high": -40.59
+        "pct_from_high": -42.99
       },
-      "beta": 0.85,
+      "beta": 0.831,
       "signal_color": "bright_red"
     },
     {
@@ -14818,17 +14818,17 @@
       "industry": "Realty",
       "isin": "INE879I01012",
       "slope_data": {
-        "slope": -60.614,
-        "raw_slope": -67.8325,
-        "r2": 0.8936,
+        "slope": -60.8323,
+        "raw_slope": -68.0108,
+        "r2": 0.8945,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 79.87,
+        "current": 75.62,
         "high52": 141.99,
-        "pct_from_high": -43.75
+        "pct_from_high": -46.74
       },
-      "beta": 1.679,
+      "beta": 1.651,
       "signal_color": "bright_red"
     },
     {
@@ -14838,17 +14838,17 @@
       "industry": "Textiles",
       "isin": "INE825A01020",
       "slope_data": {
-        "slope": -32.5461,
-        "raw_slope": -42.1662,
-        "r2": 0.7719,
+        "slope": -31.2956,
+        "raw_slope": -41.3162,
+        "r2": 0.7575,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 524.9,
+        "current": 528.5,
         "high52": 660.65,
-        "pct_from_high": -20.55
+        "pct_from_high": -20.0
       },
-      "beta": 0.384,
+      "beta": 0.385,
       "signal_color": "bright_red"
     },
     {
@@ -14858,17 +14858,17 @@
       "industry": "Automobile and Auto Components",
       "isin": "INE665L01035",
       "slope_data": {
-        "slope": 1.1773,
-        "raw_slope": 17.4821,
-        "r2": 0.0673,
+        "slope": 0.6225,
+        "raw_slope": 13.4725,
+        "r2": 0.0462,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 827.9,
+        "current": 815.0,
         "high52": 884.4,
-        "pct_from_high": -6.39
+        "pct_from_high": -7.85
       },
-      "beta": 1.011,
+      "beta": 1.001,
       "signal_color": "gray"
     },
     {
@@ -14898,17 +14898,17 @@
       "industry": "Consumer Services",
       "isin": "INE825V01034",
       "slope_data": {
-        "slope": -0.2958,
-        "raw_slope": -11.921,
-        "r2": 0.0248,
+        "slope": -0.7822,
+        "raw_slope": -15.8226,
+        "r2": 0.0494,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 490.6,
+        "current": 491.0,
         "high52": 609.94,
-        "pct_from_high": -19.57
+        "pct_from_high": -19.5
       },
-      "beta": 0.861,
+      "beta": 0.859,
       "signal_color": "gray"
     },
     {
@@ -14938,17 +14938,17 @@
       "industry": "Healthcare",
       "isin": "INE043W01024",
       "slope_data": {
-        "slope": 3.4286,
-        "raw_slope": 20.1157,
-        "r2": 0.1704,
+        "slope": 3.6214,
+        "raw_slope": 20.6995,
+        "r2": 0.1749,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1632.5,
-        "high52": 1632.5,
+        "current": 1634.7,
+        "high52": 1634.7,
         "pct_from_high": 0.0
       },
-      "beta": 0.525,
+      "beta": 0.523,
       "signal_color": "gray"
     },
     {
@@ -15038,17 +15038,17 @@
       "industry": "Capital Goods",
       "isin": "INE540H01012",
       "slope_data": {
-        "slope": -1.3982,
-        "raw_slope": -14.6685,
-        "r2": 0.0953,
+        "slope": -2.56,
+        "raw_slope": -17.6084,
+        "r2": 0.1454,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 9620.5,
+        "current": 9465.5,
         "high52": 12385.43,
-        "pct_from_high": -22.32
+        "pct_from_high": -23.58
       },
-      "beta": 0.661,
+      "beta": 0.652,
       "signal_color": "gray"
     },
     {
@@ -15178,17 +15178,17 @@
       "industry": "Capital Goods",
       "isin": "INE191B01025",
       "slope_data": {
-        "slope": 18.516,
-        "raw_slope": 91.5871,
-        "r2": 0.2022,
+        "slope": 14.182,
+        "raw_slope": 80.0328,
+        "r2": 0.1772,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 2335.0,
+        "current": 2391.4,
         "high52": 2842.0,
-        "pct_from_high": -17.84
+        "pct_from_high": -15.86
       },
-      "beta": 0.71,
+      "beta": 0.715,
       "signal_color": "gray"
     },
     {
@@ -15198,17 +15198,17 @@
       "industry": "Construction",
       "isin": "INE625G01013",
       "slope_data": {
-        "slope": 7.2598,
-        "raw_slope": 47.1954,
-        "r2": 0.1538,
+        "slope": 6.0155,
+        "raw_slope": 43.6671,
+        "r2": 0.1378,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 679.75,
+        "current": 684.3,
         "high52": 823.35,
-        "pct_from_high": -17.44
+        "pct_from_high": -16.89
       },
-      "beta": 0.935,
+      "beta": 0.934,
       "signal_color": "gray"
     },
     {
@@ -15218,17 +15218,17 @@
       "industry": "Textiles",
       "isin": "INE192B01031",
       "slope_data": {
-        "slope": 343.9392,
-        "raw_slope": 384.5749,
-        "r2": 0.8943,
+        "slope": 345.5749,
+        "raw_slope": 386.2073,
+        "r2": 0.8948,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 283.9,
+        "current": 284.95,
         "high52": 291.05,
-        "pct_from_high": -2.46
+        "pct_from_high": -2.1
       },
-      "beta": 0.968,
+      "beta": 0.965,
       "signal_color": "bright_green"
     },
     {
@@ -15238,17 +15238,17 @@
       "industry": "Consumer Services",
       "isin": "INE274F01020",
       "slope_data": {
-        "slope": 37.3296,
-        "raw_slope": 71.468,
-        "r2": 0.5223,
+        "slope": 34.2183,
+        "raw_slope": 66.5796,
+        "r2": 0.5139,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 619.4,
+        "current": 632.0,
         "high52": 684.2,
-        "pct_from_high": -9.47
+        "pct_from_high": -7.63
       },
-      "beta": 0.57,
+      "beta": 0.576,
       "signal_color": "bright_green"
     },
     {
@@ -15258,17 +15258,17 @@
       "industry": "Consumer Durables",
       "isin": "INE716A01013",
       "slope_data": {
-        "slope": 1.6312,
-        "raw_slope": 15.8767,
-        "r2": 0.1027,
+        "slope": 1.5798,
+        "raw_slope": 15.6914,
+        "r2": 0.1007,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 808.4,
+        "current": 820.25,
         "high52": 1065.73,
-        "pct_from_high": -24.15
+        "pct_from_high": -23.03
       },
-      "beta": 0.87,
+      "beta": 0.877,
       "signal_color": "gray"
     },
     {
@@ -15318,17 +15318,17 @@
       "industry": "Healthcare",
       "isin": "INE0JO301016",
       "slope_data": {
-        "slope": 53.7463,
-        "raw_slope": 99.9952,
-        "r2": 0.5375,
+        "slope": 52.3549,
+        "raw_slope": 98.3874,
+        "r2": 0.5321,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 1145.4,
+        "current": 1097.5,
         "high52": 1162.2,
-        "pct_from_high": -1.45
+        "pct_from_high": -5.57
       },
-      "beta": 0.867,
+      "beta": 0.846,
       "signal_color": "bright_green"
     },
     {
