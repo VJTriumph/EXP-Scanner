@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18 18:21 UTC",
+    "generated_at": "2026-12-21 21:52 UTC",
     "length": 90,
     "days_in_year": 252,
     "beta_window": 252,
@@ -581,15 +581,15 @@
       "name": "India VIX",
       "symbol": "^INDIAVIX",
       "slope_data": {
-        "slope": 151.8768,
-        "raw_slope": 235.6285,
-        "r2": 0.6446,
+        "slope": 151.8601,
+        "raw_slope": 235.6169,
+        "r2": 0.6445,
         "above_threshold": true
       },
       "high52_data": {
         "current": 13.39,
         "high52": 27.89,
-        "pct_from_high": -51.98
+        "pct_from_high": -51.99
       },
       "beta": -4.286,
       "signal_color": "bright_green"
@@ -3966,7 +3966,7 @@
       "isin": "INE522F01014",
       "slope_data": {
         "slope": -0.827,
-        "raw_slope": -7.7633,
+        "raw_slope": -7.7632,
         "r2": 0.1065,
         "above_threshold": true
       },
@@ -6167,18 +6167,18 @@
       "industry": "Capital Goods",
       "isin": "INE545A01024",
       "slope_data": {
-        "slope": -24.0497,
-        "raw_slope": -89.2752,
-        "r2": 0.2694,
+        "slope": -21.1264,
+        "raw_slope": -87.5467,
+        "r2": 0.2413,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 347.0,
+        "current": 362.1,
         "high52": 739.25,
-        "pct_from_high": -53.06
+        "pct_from_high": -51.02
       },
-      "beta": 1.635,
-      "signal_color": "faded_red"
+      "beta": 1.651,
+      "signal_color": "gray"
     },
     {
       "name": "H.G. Infra Engineering Ltd.",
@@ -6827,17 +6827,17 @@
       "industry": "Financial Services",
       "isin": "INE726G01019",
       "slope_data": {
-        "slope": -7.8838,
-        "raw_slope": -27.5026,
-        "r2": 0.2867,
+        "slope": -7.4317,
+        "raw_slope": -26.9185,
+        "r2": 0.2761,
         "above_threshold": true
       },
       "high52_data": {
-        "current": 455.2,
+        "current": 451.9,
         "high52": 522.35,
-        "pct_from_high": -12.86
+        "pct_from_high": -13.49
       },
-      "beta": 0.814,
+      "beta": 0.812,
       "signal_color": "faded_red"
     },
     {
@@ -9317,19 +9317,10 @@
       "yahoo_symbol": "MAHSCOOTER.NS",
       "industry": "Financial Services",
       "isin": "INE288A01013",
-      "slope_data": {
-        "slope": -7.5982,
-        "raw_slope": -22.1883,
-        "r2": 0.3424,
-        "above_threshold": true
-      },
-      "high52_data": {
-        "current": 12837.0,
-        "high52": 14064.87,
-        "pct_from_high": -8.73
-      },
-      "beta": 1.006,
-      "signal_color": "faded_red"
+      "slope_data": null,
+      "high52_data": null,
+      "beta": null,
+      "signal_color": "gray"
     },
     {
       "name": "Maharashtra Seamless Ltd.",
